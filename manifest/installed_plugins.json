@@ -139,6 +139,16 @@
         "lastUpdated": "2026-11-06T13:32:55.249Z",
         "gitCommitSha": "32e158c59679f72c73fbd179a943de64ae13c90c"
       }
+    ],
+    "pstack@cursor-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/Users/lukehowsam/.claude/plugins/cache/cursor-plugins/pstack/0.15.36",
+        "version": "0.15.36",
+        "installedAt": "2026-11-14T19:48:04.329Z",
+        "lastUpdated": "2026-11-14T19:48:04.329Z",
+        "gitCommitSha": "3dbd22ff12742fb28c9700b9760baa29ed41dc13"
+      }
     ]
   }
 }

@@ -5,7 +5,7 @@
       "repo": "anthropics/claude-plugins-official"
     },
     "installLocation": "/Users/lukehowsam/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-11-13T21:53:06.926Z"
+    "lastUpdated": "2026-11-14T21:56:54.887Z"
   },
   "expo-plugins": {
     "source": {
@@ -62,5 +62,13 @@
     },
     "installLocation": "/Users/lukehowsam/.claude/plugins/marketplaces/vastai-skills",
     "lastUpdated": "2026-11-06T13:32:50.105Z"
+  },
+  "cursor-plugins": {
+    "source": {
+      "source": "github",
+      "repo": "cursor/plugins"
+    },
+    "installLocation": "/Users/lukehowsam/.claude/plugins/marketplaces/cursor-plugins",
+    "lastUpdated": "2026-11-14T19:48:02.559Z"
   }
 }

@@ -56,13 +56,13 @@
       "updatedAt": "2026-09-29T10:48:52.248Z"
     },
     "seo-audit": {
-      "source": "coreyhaines31/marketingskills",
+      "source": "kostja94/marketing-skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/seo-audit/SKILL.md",
-      "skillFolderHash": "88e419e823dc951fc243243ec91e888c5088f7f1",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/structure/seo-audit/SKILL.md",
+      "skillFolderHash": "ca4be7e7373528e144fe2f1a0939ec98de843b24",
       "installedAt": "2026-02-07T22:38:54.362Z",
-      "updatedAt": "2026-09-29T10:48:53.685Z"
+      "updatedAt": "2026-11-15T11:36:13.015Z"
     },
     "brainstorming": {
       "source": "obra/superpowers",
@@ -146,13 +146,13 @@
       "updatedAt": "2026-09-29T10:49:13.495Z"
     },
     "programmatic-seo": {
-      "source": "coreyhaines31/marketingskills",
+      "source": "kostja94/marketing-skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/programmatic-seo/SKILL.md",
-      "skillFolderHash": "afbffddf471de4fc36f31fb0e502be1d79a3cf1d",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/programmatic-seo/SKILL.md",
+      "skillFolderHash": "17856b2f770b92cb84beaa467ec632fb810a7aaf",
       "installedAt": "2026-03-25T15:23:38.720Z",
-      "updatedAt": "2026-09-29T10:48:55.860Z"
+      "updatedAt": "2026-11-15T11:36:13.003Z"
     },
     "pdf": {
       "source": "anthropics/skills",
@@ -726,14 +726,13 @@
       "updatedAt": "2026-07-06T16:30:44.075Z"
     },
     "keyword-research": {
-      "source": "eronred/aso-skills",
+      "source": "kostja94/marketing-skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/eronred/aso-skills.git",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "skillPath": "skills/keyword-research/SKILL.md",
-      "skillFolderHash": "803744bc8a8f4545c9aad99e0ea8e1992082a9d1",
-      "pluginName": "aso-skills",
+      "skillFolderHash": "27dd37210c579ffa24ed8ab9f7468b3213a8f722",
       "installedAt": "2026-07-06T16:30:44.075Z",
-      "updatedAt": "2026-07-06T16:30:44.075Z"
+      "updatedAt": "2026-11-15T11:36:12.969Z"
     },
     "market-movers": {
       "source": "eronred/aso-skills",
@@ -930,13 +929,13 @@
       "updatedAt": "2026-07-06T16:30:44.084Z"
     },
     "referral-program": {
-      "source": "eronred/aso-skills",
+      "source": "kostja94/marketing-skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/eronred/aso-skills.git",
-      "skillPath": "skills/referral-program/SKILL.md",
-      "skillFolderHash": "27080b09eb1ffe2608cccbd190ec98be1f7901d9",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/partnerships/referral-program/SKILL.md",
+      "skillFolderHash": "9afdffa1bfa7693d55e4aa5efc6f28fc94080563",
       "installedAt": "2026-07-06T16:30:44.084Z",
-      "updatedAt": "2026-07-06T16:30:44.084Z"
+      "updatedAt": "2026-11-15T11:36:13.008Z"
     },
     "seasonal-aso": {
       "source": "eronred/aso-skills",
@@ -2504,6 +2503,2859 @@
       "skillFolderHash": "7ebbbc395fe6fc99cc38e4d192c0ae7a0ce8e5ae",
       "installedAt": "2026-11-14T19:12:33.487Z",
       "updatedAt": "2026-11-14T19:12:33.487Z"
+    },
+    "remotion-best-practices": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "skillFolderHash": "c258c072991d762e93b946a8ac40bc8da4e04c70",
+      "installedAt": "2026-11-15T11:35:22.610Z",
+      "updatedAt": "2026-11-15T11:35:22.610Z"
+    },
+    "remotion-captions": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "skillFolderHash": "44c9f0c5259067161bb6740d3b780d986a462450",
+      "installedAt": "2026-11-15T11:35:22.612Z",
+      "updatedAt": "2026-11-15T11:35:22.612Z"
+    },
+    "remotion-create": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "skillFolderHash": "654e23e4e650828d87bb654590d12c4606c871db",
+      "installedAt": "2026-11-15T11:35:22.612Z",
+      "updatedAt": "2026-11-15T11:35:22.612Z"
+    },
+    "remotion-docs": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "skillFolderHash": "77bd7edfecb65031ad0398fe417e9590da219271",
+      "installedAt": "2026-11-15T11:35:22.613Z",
+      "updatedAt": "2026-11-15T11:35:22.613Z"
+    },
+    "remotion-interactivity": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-interactivity/SKILL.md",
+      "skillFolderHash": "2ee2d3f227235573dc08f3124e543fb020c41a18",
+      "installedAt": "2026-11-15T11:35:22.614Z",
+      "updatedAt": "2026-11-15T11:35:22.614Z"
+    },
+    "remotion-license": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-license/SKILL.md",
+      "skillFolderHash": "0bb2e8c1d363a9d31879dc5893281209d618fbd2",
+      "installedAt": "2026-11-15T11:35:22.614Z",
+      "updatedAt": "2026-11-15T11:35:22.614Z"
+    },
+    "remotion-maps": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "skillFolderHash": "008b8ef182227f2d1048a79df0bdd88101f2b08f",
+      "installedAt": "2026-11-15T11:35:22.615Z",
+      "updatedAt": "2026-11-15T11:35:22.615Z"
+    },
+    "remotion-markup": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "skillFolderHash": "9e231f2104d1d384a32060aa72ab4be6d2864493",
+      "installedAt": "2026-11-15T11:35:22.616Z",
+      "updatedAt": "2026-11-15T11:35:22.616Z"
+    },
+    "remotion-multimedia": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "skillFolderHash": "35a73843e82a64a09060a56141cd57fcf02e3522",
+      "installedAt": "2026-11-15T11:35:22.617Z",
+      "updatedAt": "2026-11-15T11:35:22.617Z"
+    },
+    "remotion-render": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "skillFolderHash": "ae913883b7ae0ea1e06c3aa10409400d1cdfc0ab",
+      "installedAt": "2026-11-15T11:35:22.617Z",
+      "updatedAt": "2026-11-15T11:35:22.617Z"
+    },
+    "remotion-saas": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-saas/SKILL.md",
+      "skillFolderHash": "aedd1e70b0cb0c121ae06a851b98ea423f212c56",
+      "installedAt": "2026-11-15T11:35:22.618Z",
+      "updatedAt": "2026-11-15T11:35:22.618Z"
+    },
+    "remotion-studio": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "skillFolderHash": "e591150a5284fa62376358710adb265790db4848",
+      "installedAt": "2026-11-15T11:35:22.619Z",
+      "updatedAt": "2026-11-15T11:35:22.619Z"
+    },
+    "remotion-upgrade": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion-upgrade/SKILL.md",
+      "skillFolderHash": "73e604304708398c09f6e4c924c281f7f02b60fa",
+      "installedAt": "2026-11-15T11:35:22.619Z",
+      "updatedAt": "2026-11-15T11:35:22.619Z"
+    },
+    "404-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/404/SKILL.md",
+      "skillFolderHash": "bf734ad269b7a4eb062bf9370be3822de60bc4da",
+      "installedAt": "2026-11-15T11:36:12.892Z",
+      "updatedAt": "2026-11-15T11:36:12.892Z"
+    },
+    "about-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/brand/about/SKILL.md",
+      "skillFolderHash": "4d489db74434cef3b6ba17165161d49967861e85",
+      "installedAt": "2026-11-15T11:36:12.893Z",
+      "updatedAt": "2026-11-15T11:36:12.893Z"
+    },
+    "affiliate-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/partnerships/affiliate-marketing/SKILL.md",
+      "skillFolderHash": "454661beed3fda344ce309557daf56005803502d",
+      "installedAt": "2026-11-15T11:36:12.894Z",
+      "updatedAt": "2026-11-15T11:36:12.894Z"
+    },
+    "affiliate-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/affiliate-program/SKILL.md",
+      "skillFolderHash": "fa3e74cca1cbc266a08d61dc35672d3fc117ae54",
+      "installedAt": "2026-11-15T11:36:12.895Z",
+      "updatedAt": "2026-11-15T11:36:12.895Z"
+    },
+    "ai-traffic-tracking": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/analytics/sources/ai-traffic/SKILL.md",
+      "skillFolderHash": "9223e9cccaa6d182c7a095754c1139b183aa48d9",
+      "installedAt": "2026-11-15T11:36:12.896Z",
+      "updatedAt": "2026-11-15T11:36:12.896Z"
+    },
+    "alternatives-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/alternatives/SKILL.md",
+      "skillFolderHash": "c43d2d0ec69df30804d5293e554be20c4eaf3d01",
+      "installedAt": "2026-11-15T11:36:12.897Z",
+      "updatedAt": "2026-11-15T11:36:12.897Z"
+    },
+    "analytics-tracking": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/analytics/tracking/SKILL.md",
+      "skillFolderHash": "9fb1d85792f1cf7f8767d78686cfbc085f2112dd",
+      "installedAt": "2026-11-15T11:36:12.897Z",
+      "updatedAt": "2026-11-15T11:36:12.897Z"
+    },
+    "api-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/api/SKILL.md",
+      "skillFolderHash": "dc24d22e33bb9fc1ee47ffdf98c8a0f62c9e8ba7",
+      "installedAt": "2026-11-15T11:36:12.898Z",
+      "updatedAt": "2026-11-15T11:36:12.898Z"
+    },
+    "app-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/formats/app-ads/SKILL.md",
+      "skillFolderHash": "803d3fc7d2e6290d1ea0f73c272f5c46c6ed6d39",
+      "installedAt": "2026-11-15T11:36:12.899Z",
+      "updatedAt": "2026-11-15T11:36:12.899Z"
+    },
+    "article-content": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/content/article/SKILL.md",
+      "skillFolderHash": "e2f5c53b8e1795407a556ef4c8a8848d31d74d12",
+      "installedAt": "2026-11-15T11:36:12.900Z",
+      "updatedAt": "2026-11-15T11:36:12.900Z"
+    },
+    "article-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/article/SKILL.md",
+      "skillFolderHash": "178bf436d314146e9e094580d3dca56bc338f0b8",
+      "installedAt": "2026-11-15T11:36:12.901Z",
+      "updatedAt": "2026-11-15T11:36:12.901Z"
+    },
+    "backlink-analysis": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/off-page/backlink-analysis/SKILL.md",
+      "skillFolderHash": "b7d7992bd9f05a01daff5c28e71058cb5ff29eac",
+      "installedAt": "2026-11-15T11:36:12.902Z",
+      "updatedAt": "2026-11-15T11:36:12.902Z"
+    },
+    "blog-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/blog/SKILL.md",
+      "skillFolderHash": "e1cb097cae00d954859330b9428b1fb38d5eb05e",
+      "installedAt": "2026-11-15T11:36:12.903Z",
+      "updatedAt": "2026-11-15T11:36:12.903Z"
+    },
+    "brand-monitoring": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/brand/brand-monitoring/SKILL.md",
+      "skillFolderHash": "65f898d8838ab291df04c181a1a87e31fd17a901",
+      "installedAt": "2026-11-15T11:36:12.903Z",
+      "updatedAt": "2026-11-15T11:36:12.903Z"
+    },
+    "brand-protection": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/brand/brand-protection/SKILL.md",
+      "skillFolderHash": "d2536e0e30cd412baae8bb328b9f2b8cd83f2e9c",
+      "installedAt": "2026-11-15T11:36:12.904Z",
+      "updatedAt": "2026-11-15T11:36:12.904Z"
+    },
+    "brand-visual-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/branding/brand-visual/SKILL.md",
+      "skillFolderHash": "75be2989c928d0badc7d7ede6357de59bbeee645",
+      "installedAt": "2026-11-15T11:36:12.905Z",
+      "updatedAt": "2026-11-15T11:36:12.905Z"
+    },
+    "branding": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/brand/branding/SKILL.md",
+      "skillFolderHash": "367267a6787d8cc7a71ff9f657bf013e19661985",
+      "installedAt": "2026-11-15T11:36:12.906Z",
+      "updatedAt": "2026-11-15T11:36:12.906Z"
+    },
+    "breadcrumb-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/navigation/breadcrumb/SKILL.md",
+      "skillFolderHash": "640dd8b40904e583f8c9ec36d589f3a255cb8a4a",
+      "installedAt": "2026-11-15T11:36:12.906Z",
+      "updatedAt": "2026-11-15T11:36:12.906Z"
+    },
+    "canonical-tag": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/canonical/SKILL.md",
+      "skillFolderHash": "03e3f947780584fdf10e7f1751ee24818ba470e9",
+      "installedAt": "2026-11-15T11:36:12.907Z",
+      "updatedAt": "2026-11-15T11:36:12.907Z"
+    },
+    "card": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/layout/card/SKILL.md",
+      "skillFolderHash": "93a2dd4145b8bc67028781b68bc60e98d9f211ba",
+      "installedAt": "2026-11-15T11:36:12.908Z",
+      "updatedAt": "2026-11-15T11:36:12.908Z"
+    },
+    "careers-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/careers/SKILL.md",
+      "skillFolderHash": "5265de076d6effdf76e1556d97c34a6f04db0339",
+      "installedAt": "2026-11-15T11:36:12.909Z",
+      "updatedAt": "2026-11-15T11:36:12.909Z"
+    },
+    "carousel": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/layout/carousel/SKILL.md",
+      "skillFolderHash": "11abb9429de6a50f12f8970f79e477832b9ad216",
+      "installedAt": "2026-11-15T11:36:12.909Z",
+      "updatedAt": "2026-11-15T11:36:12.909Z"
+    },
+    "category-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/category-pages/SKILL.md",
+      "skillFolderHash": "fe9dd2a3b9049924f57c022a45d7b651257a3859",
+      "installedAt": "2026-11-15T11:36:12.910Z",
+      "updatedAt": "2026-11-15T11:36:12.910Z"
+    },
+    "changelog-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/changelog/SKILL.md",
+      "skillFolderHash": "e87bf9a6f14c0b29d20f538f3258883da2ec76b8",
+      "installedAt": "2026-11-15T11:36:12.911Z",
+      "updatedAt": "2026-11-15T11:36:12.911Z"
+    },
+    "cold-start-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/cold-start/SKILL.md",
+      "skillFolderHash": "78f68164af08d9d90e4d7763312254be2022cb54",
+      "installedAt": "2026-11-15T11:36:12.912Z",
+      "updatedAt": "2026-11-15T11:36:12.912Z"
+    },
+    "community-forum": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/community/community-forum/SKILL.md",
+      "skillFolderHash": "2ca84b493cf2b4f3ce3dd11cf866d10577338647",
+      "installedAt": "2026-11-15T11:36:12.913Z",
+      "updatedAt": "2026-11-15T11:36:12.913Z"
+    },
+    "comparison-table-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/content/comparison-table/SKILL.md",
+      "skillFolderHash": "eedef01ba15aeb4187b612b80453b79a46782398",
+      "installedAt": "2026-11-15T11:36:12.913Z",
+      "updatedAt": "2026-11-15T11:36:12.913Z"
+    },
+    "competitor-research": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/competitor-research/SKILL.md",
+      "skillFolderHash": "7cb78f5dd1d9c1e2b11ae260c7fd54a924bc5848",
+      "installedAt": "2026-11-15T11:36:12.914Z",
+      "updatedAt": "2026-11-15T11:36:12.914Z"
+    },
+    "contact-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/brand/contact/SKILL.md",
+      "skillFolderHash": "9fd0af9be68aa0b9804bf9e10e266c1b38a0856e",
+      "installedAt": "2026-11-15T11:36:12.915Z",
+      "updatedAt": "2026-11-15T11:36:12.915Z"
+    },
+    "content-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/brand/content-marketing/SKILL.md",
+      "skillFolderHash": "cded59bedfa227fe40f58689e095bcba2cb6eefe",
+      "installedAt": "2026-11-15T11:36:12.916Z",
+      "updatedAt": "2026-11-15T11:36:12.916Z"
+    },
+    "content-optimization": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/content/content-optimization/SKILL.md",
+      "skillFolderHash": "841522e835ea582742f16147f4bd46e504f1d1f6",
+      "installedAt": "2026-11-15T11:36:12.917Z",
+      "updatedAt": "2026-11-15T11:36:12.917Z"
+    },
+    "content-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/content/content-strategy/SKILL.md",
+      "skillFolderHash": "cd784299216cab504878588e9c8ec11a49f7bf65",
+      "installedAt": "2026-11-15T11:36:12.918Z",
+      "updatedAt": "2026-11-15T11:36:12.918Z"
+    },
+    "contest-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/contest/SKILL.md",
+      "skillFolderHash": "7a9d5d933039d909af1c376c88d592058fff3ae5",
+      "installedAt": "2026-11-15T11:36:12.919Z",
+      "updatedAt": "2026-11-15T11:36:12.919Z"
+    },
+    "conversion-optimization": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/conversion/SKILL.md",
+      "skillFolderHash": "4c8f1f306fb11606829720467f99d9df8616975d",
+      "installedAt": "2026-11-15T11:36:12.920Z",
+      "updatedAt": "2026-11-15T11:36:12.920Z"
+    },
+    "cookie-policy-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/legal/cookie-policy/SKILL.md",
+      "skillFolderHash": "bfcd654f2c2870c445e5ed805da3e1d2fb385699",
+      "installedAt": "2026-11-15T11:36:12.921Z",
+      "updatedAt": "2026-11-15T11:36:12.921Z"
+    },
+    "copywriting": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/content/copywriting/SKILL.md",
+      "skillFolderHash": "a220422177921f446897dd8d9cdc3d56801fea71",
+      "installedAt": "2026-11-15T11:36:12.922Z",
+      "updatedAt": "2026-11-15T11:36:12.922Z"
+    },
+    "core-web-vitals": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/core-web-vitals/SKILL.md",
+      "skillFolderHash": "e50a2b2476504736c0be3d7aff979e073a9188e0",
+      "installedAt": "2026-11-15T11:36:12.922Z",
+      "updatedAt": "2026-11-15T11:36:12.922Z"
+    },
+    "creator-program": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/partnerships/creator-program/SKILL.md",
+      "skillFolderHash": "a20a17743d2ba30cdf9f6303f27131ca5d5a7e7c",
+      "installedAt": "2026-11-15T11:36:12.923Z",
+      "updatedAt": "2026-11-15T11:36:12.923Z"
+    },
+    "cta-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/conversion/cta/SKILL.md",
+      "skillFolderHash": "32926a8658bdeef9cf494bf5b69fc7ef6d77a6d7",
+      "installedAt": "2026-11-15T11:36:12.924Z",
+      "updatedAt": "2026-11-15T11:36:12.924Z"
+    },
+    "ctv-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/formats/ctv-ads/SKILL.md",
+      "skillFolderHash": "50868de1a2cf74a42125f14c93369c7eb02cf726",
+      "installedAt": "2026-11-15T11:36:12.924Z",
+      "updatedAt": "2026-11-15T11:36:12.924Z"
+    },
+    "customer-stories-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/customer-stories/SKILL.md",
+      "skillFolderHash": "5d4f15d32bfd785602213d762aaba3bfcf44a424",
+      "installedAt": "2026-11-15T11:36:12.925Z",
+      "updatedAt": "2026-11-15T11:36:12.925Z"
+    },
+    "directory-listing-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/formats/directory-listing-ads/SKILL.md",
+      "skillFolderHash": "0d2a2f33c80f9827a2f9d3086932c9c9567267c6",
+      "installedAt": "2026-11-15T11:36:12.926Z",
+      "updatedAt": "2026-11-15T11:36:12.926Z"
+    },
+    "directory-submission": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/community/directory-submission/SKILL.md",
+      "skillFolderHash": "4989736e7362fb81d9921107a0e56e319f219db3",
+      "installedAt": "2026-11-15T11:36:12.927Z",
+      "updatedAt": "2026-11-15T11:36:12.927Z"
+    },
+    "disclosure-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/disclosure/SKILL.md",
+      "skillFolderHash": "426119f5e3e5682f4a2a30f7875dbca1a814af6b",
+      "installedAt": "2026-11-15T11:36:12.928Z",
+      "updatedAt": "2026-11-15T11:36:12.928Z"
+    },
+    "display-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/formats/display-ads/SKILL.md",
+      "skillFolderHash": "9761a84d5e817cedcf79e48d66d28467f978e21c",
+      "installedAt": "2026-11-15T11:36:12.928Z",
+      "updatedAt": "2026-11-15T11:36:12.928Z"
+    },
+    "distribution-channels": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/distribution/distribution-channels/SKILL.md",
+      "skillFolderHash": "75b04e7821bee602eb1aab7944f186d74f6603eb",
+      "installedAt": "2026-11-15T11:36:12.929Z",
+      "updatedAt": "2026-11-15T11:36:12.929Z"
+    },
+    "docs-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/docs/SKILL.md",
+      "skillFolderHash": "3cf4446322ca6a7522abe2de03a8e23e28b18708",
+      "installedAt": "2026-11-15T11:36:12.930Z",
+      "updatedAt": "2026-11-15T11:36:12.930Z"
+    },
+    "download-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/download/SKILL.md",
+      "skillFolderHash": "80f73618aa702ffe74dd61bc342f6c5a054d6c78",
+      "installedAt": "2026-11-15T11:36:12.931Z",
+      "updatedAt": "2026-11-15T11:36:12.931Z"
+    },
+    "education-program": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/partnerships/education-program/SKILL.md",
+      "skillFolderHash": "eac95f6891e422125ffc5e32a33077e88029b9a0",
+      "installedAt": "2026-11-15T11:36:12.932Z",
+      "updatedAt": "2026-11-15T11:36:12.932Z"
+    },
+    "eeat-signals": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/content/eeat-signals/SKILL.md",
+      "skillFolderHash": "1a435e2a1cac584bd44587bf49bd1abe946b4aea",
+      "installedAt": "2026-11-15T11:36:12.933Z",
+      "updatedAt": "2026-11-15T11:36:12.933Z"
+    },
+    "email-marketing": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "email-marketing/SKILL.md",
+      "skillFolderHash": "a85e40869eceb555a5ffb4a54d854d25a40c40ac",
+      "installedAt": "2026-11-15T11:36:12.933Z",
+      "updatedAt": "2026-11-15T11:36:33.420Z"
+    },
+    "employee-generated-content": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/owned/employee-generated-content/SKILL.md",
+      "skillFolderHash": "839bb52a83ad7376ad83834750e34fe96ee0915d",
+      "installedAt": "2026-11-15T11:36:12.934Z",
+      "updatedAt": "2026-11-15T11:36:12.934Z"
+    },
+    "entity-seo": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/entity-seo/SKILL.md",
+      "skillFolderHash": "129d36828d378e51fbe1c3235e41bec7ba500923",
+      "installedAt": "2026-11-15T11:36:12.935Z",
+      "updatedAt": "2026-11-15T11:36:12.935Z"
+    },
+    "faq-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/faq/SKILL.md",
+      "skillFolderHash": "80e4e7c4e7135a4868076c4a50da2a035d2b9a7e",
+      "installedAt": "2026-11-15T11:36:12.936Z",
+      "updatedAt": "2026-11-15T11:36:12.936Z"
+    },
+    "favicon-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/branding/favicon/SKILL.md",
+      "skillFolderHash": "269e88258e5969600d1752df82c09cc52e99d6e4",
+      "installedAt": "2026-11-15T11:36:12.937Z",
+      "updatedAt": "2026-11-15T11:36:12.937Z"
+    },
+    "featured-snippet": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/featured-snippet/SKILL.md",
+      "skillFolderHash": "9f87253e90cb6266bd6440bb8400b1da53e51396",
+      "installedAt": "2026-11-15T11:36:12.938Z",
+      "updatedAt": "2026-11-15T11:36:12.938Z"
+    },
+    "features-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/features/SKILL.md",
+      "skillFolderHash": "5f2b49b1d7f8a1fdfa454beaa1a2e0f77ec6223a",
+      "installedAt": "2026-11-15T11:36:12.938Z",
+      "updatedAt": "2026-11-15T11:36:12.938Z"
+    },
+    "feedback-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/feedback/SKILL.md",
+      "skillFolderHash": "b410597e8f774df614069382749ac9d1afea6c0d",
+      "installedAt": "2026-11-15T11:36:12.939Z",
+      "updatedAt": "2026-11-15T11:36:12.939Z"
+    },
+    "footer-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/navigation/footer/SKILL.md",
+      "skillFolderHash": "a03d7df42368064b1ed488a46df772024ce974dd",
+      "installedAt": "2026-11-15T11:36:12.940Z",
+      "updatedAt": "2026-11-15T11:36:12.940Z"
+    },
+    "generative-engine-optimization": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/commercial/geo/SKILL.md",
+      "skillFolderHash": "9d78b928db7b71055b176a67b29c471257eb8af4",
+      "installedAt": "2026-11-15T11:36:12.941Z",
+      "updatedAt": "2026-11-15T11:36:12.941Z"
+    },
+    "github": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/github/SKILL.md",
+      "skillFolderHash": "c2582280fc0f4db292d4f16a45451d5db8d354e9",
+      "installedAt": "2026-11-15T11:36:12.942Z",
+      "updatedAt": "2026-11-15T11:36:12.942Z"
+    },
+    "glossary-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/glossary/SKILL.md",
+      "skillFolderHash": "2467ae11619c98cd6dbf12acdac92196cf4fb143",
+      "installedAt": "2026-11-15T11:36:12.943Z",
+      "updatedAt": "2026-11-15T11:36:12.943Z"
+    },
+    "google-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/platforms/google-ads/SKILL.md",
+      "skillFolderHash": "f6b5df52e9bd32b31549282d1e02cfa369577a19",
+      "installedAt": "2026-11-15T11:36:12.943Z",
+      "updatedAt": "2026-11-15T11:36:12.943Z"
+    },
+    "google-search-console": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/analytics/seo/google-search-console/SKILL.md",
+      "skillFolderHash": "8958c273e2f4aac0f0d740f3b6d9814c31a3d380",
+      "installedAt": "2026-11-15T11:36:12.944Z",
+      "updatedAt": "2026-11-15T11:36:12.944Z"
+    },
+    "grid": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/layout/grid/SKILL.md",
+      "skillFolderHash": "664096dedd42874f0fe3317a16254a049b8f8311",
+      "installedAt": "2026-11-15T11:36:12.945Z",
+      "updatedAt": "2026-11-15T11:36:12.945Z"
+    },
+    "grokipedia-recommendations": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/grokipedia/SKILL.md",
+      "skillFolderHash": "c578c1c60c02ab2177fcd0f72dec0fe9fe3cd5ee",
+      "installedAt": "2026-11-15T11:36:12.946Z",
+      "updatedAt": "2026-11-15T11:36:12.946Z"
+    },
+    "growth-funnel": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/growth-funnel/SKILL.md",
+      "skillFolderHash": "fcc3d11c3732d480648bda5a12ad0c4c04b4c165",
+      "installedAt": "2026-11-15T11:36:12.947Z",
+      "updatedAt": "2026-11-15T11:36:12.947Z"
+    },
+    "gtm-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/gtm/SKILL.md",
+      "skillFolderHash": "4e23ccbb38395c84cc18de6eda9476b2b4e01179",
+      "installedAt": "2026-11-15T11:36:12.948Z",
+      "updatedAt": "2026-11-15T11:36:12.948Z"
+    },
+    "heading-structure": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/heading/SKILL.md",
+      "skillFolderHash": "6ecc4f1d800c15e0e8e9accaf97d2997e89a939c",
+      "installedAt": "2026-11-15T11:36:12.949Z",
+      "updatedAt": "2026-11-15T11:36:12.949Z"
+    },
+    "hero-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/branding/hero/SKILL.md",
+      "skillFolderHash": "ec673365cc4feb8560a57600b5d2e046f12ad45f",
+      "installedAt": "2026-11-15T11:36:12.950Z",
+      "updatedAt": "2026-11-15T11:36:12.950Z"
+    },
+    "homepage-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/brand/home/SKILL.md",
+      "skillFolderHash": "c913f0b6c8cb2bc52c72fc94c4b0a62919b9a646",
+      "installedAt": "2026-11-15T11:36:12.951Z",
+      "updatedAt": "2026-11-15T11:36:12.951Z"
+    },
+    "howto-section-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/content/howto-section/SKILL.md",
+      "skillFolderHash": "06a395da4d455485932d5a5364d5a9ed730ba329",
+      "installedAt": "2026-11-15T11:36:12.952Z",
+      "updatedAt": "2026-11-15T11:36:12.952Z"
+    },
+    "image-optimization": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/image-optimization/SKILL.md",
+      "skillFolderHash": "e654a46fda6ce885dbad17245922701cd2c87607",
+      "installedAt": "2026-11-15T11:36:12.953Z",
+      "updatedAt": "2026-11-15T11:36:12.953Z"
+    },
+    "indexing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/indexing/SKILL.md",
+      "skillFolderHash": "1bf949bcd393ff9962fb7bf74f50e4ea81b0dc19",
+      "installedAt": "2026-11-15T11:36:12.954Z",
+      "updatedAt": "2026-11-15T11:36:12.954Z"
+    },
+    "indexnow": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/indexnow/SKILL.md",
+      "skillFolderHash": "8f33e63cb48cd66e7b9f5c3dcb304a34ca9ede67",
+      "installedAt": "2026-11-15T11:36:12.955Z",
+      "updatedAt": "2026-11-15T11:36:12.955Z"
+    },
+    "indie-hacker-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/indie-hacker/SKILL.md",
+      "skillFolderHash": "b38266706ec8d0a71ff5f5b8444bacf2d551ac46",
+      "installedAt": "2026-11-15T11:36:12.956Z",
+      "updatedAt": "2026-11-15T11:36:12.956Z"
+    },
+    "influencer-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/partnerships/influencer-marketing/SKILL.md",
+      "skillFolderHash": "2d491c93b6646a273b515a93032020d71b47b278",
+      "installedAt": "2026-11-15T11:36:12.957Z",
+      "updatedAt": "2026-11-15T11:36:12.957Z"
+    },
+    "integrated-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/brand/integrated-marketing/SKILL.md",
+      "skillFolderHash": "190cd248da1859d51a4926127fe144e119531edb",
+      "installedAt": "2026-11-15T11:36:12.958Z",
+      "updatedAt": "2026-11-15T11:36:12.958Z"
+    },
+    "integrations-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/integrations/SKILL.md",
+      "skillFolderHash": "52ae9eea4bbcbb201359fa6358bad44765a7b0ec",
+      "installedAt": "2026-11-15T11:36:12.959Z",
+      "updatedAt": "2026-11-15T11:36:12.959Z"
+    },
+    "internal-links": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/internal-links/SKILL.md",
+      "skillFolderHash": "8ab83b47a66332c76330008184c83d765761da65",
+      "installedAt": "2026-11-15T11:36:12.960Z",
+      "updatedAt": "2026-11-15T11:36:12.960Z"
+    },
+    "keyword-clustering": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/keyword-clustering/SKILL.md",
+      "skillFolderHash": "9c5670e18fdb876c20a13d777ba3520b3b45427c",
+      "installedAt": "2026-11-15T11:36:12.961Z",
+      "updatedAt": "2026-11-15T11:36:12.961Z"
+    },
+    "keyword-discovery": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/keyword-discovery/SKILL.md",
+      "skillFolderHash": "72ccaa2126759d1db4152c617df58d9bd960881e",
+      "installedAt": "2026-11-15T11:36:12.962Z",
+      "updatedAt": "2026-11-15T11:36:12.962Z"
+    },
+    "keyword-mapping": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/keyword-mapping/SKILL.md",
+      "skillFolderHash": "f8435520ee2c19b2600f9a0494ce68117ff4bb4e",
+      "installedAt": "2026-11-15T11:36:12.965Z",
+      "updatedAt": "2026-11-15T11:36:12.965Z"
+    },
+    "keyword-opportunity": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/keyword-opportunity/SKILL.md",
+      "skillFolderHash": "ea9e62f750421c654a8e1d572c16d39e8b84383e",
+      "installedAt": "2026-11-15T11:36:12.968Z",
+      "updatedAt": "2026-11-15T11:36:12.968Z"
+    },
+    "landing-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/landing-page/SKILL.md",
+      "skillFolderHash": "20868637eb0bf72bee286cbc1360869a1fecce4d",
+      "installedAt": "2026-11-15T11:36:12.970Z",
+      "updatedAt": "2026-11-15T11:36:12.970Z"
+    },
+    "legal-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/legal/legal/SKILL.md",
+      "skillFolderHash": "3b8bc80c61cfa311c476d266569375905004a37e",
+      "installedAt": "2026-11-15T11:36:12.972Z",
+      "updatedAt": "2026-11-15T11:36:12.972Z"
+    },
+    "link-building": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/off-page/link-building/SKILL.md",
+      "skillFolderHash": "30399d6fdb51aa8608e69b312800456f26127dd5",
+      "installedAt": "2026-11-15T11:36:12.973Z",
+      "updatedAt": "2026-11-15T11:36:12.973Z"
+    },
+    "linkedin-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/platforms/linkedin-ads/SKILL.md",
+      "skillFolderHash": "d9353094f5338ed3be054f99fdfdf5a9e16c623f",
+      "installedAt": "2026-11-15T11:36:12.974Z",
+      "updatedAt": "2026-11-15T11:36:12.974Z"
+    },
+    "linkedin-posts": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/linkedin/SKILL.md",
+      "skillFolderHash": "fc6335bdc8a892c20ee62671940bae29988e9f51",
+      "installedAt": "2026-11-15T11:36:12.975Z",
+      "updatedAt": "2026-11-15T11:36:12.975Z"
+    },
+    "list": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/layout/list/SKILL.md",
+      "skillFolderHash": "668705da7642ef725a8b7a5d10508730b0a5ce57",
+      "installedAt": "2026-11-15T11:36:12.976Z",
+      "updatedAt": "2026-11-15T11:36:12.976Z"
+    },
+    "local-seo": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/local/SKILL.md",
+      "skillFolderHash": "76e8aad85a9c6f8013e2a3e3e065492094e64607",
+      "installedAt": "2026-11-15T11:36:12.977Z",
+      "updatedAt": "2026-11-15T11:36:12.977Z"
+    },
+    "localization-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/commercial/localization/SKILL.md",
+      "skillFolderHash": "dbe60724fb0c7903489bb879b9c8f1fa2db41a5a",
+      "installedAt": "2026-11-15T11:36:12.978Z",
+      "updatedAt": "2026-11-15T11:36:12.978Z"
+    },
+    "logo-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/branding/logo/SKILL.md",
+      "skillFolderHash": "de2924aafb5ec216388dc1a2d8ebe75666a8d46d",
+      "installedAt": "2026-11-15T11:36:12.979Z",
+      "updatedAt": "2026-11-15T11:36:12.979Z"
+    },
+    "masonry": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/layout/masonry/SKILL.md",
+      "skillFolderHash": "901083c27e89c7e5e58b1891bd8a002fbd72c906",
+      "installedAt": "2026-11-15T11:36:12.980Z",
+      "updatedAt": "2026-11-15T11:36:12.980Z"
+    },
+    "media-kit-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/media-kit/SKILL.md",
+      "skillFolderHash": "20113e092697fdfcedeadcac5ef3fb8a03661cf6",
+      "installedAt": "2026-11-15T11:36:12.981Z",
+      "updatedAt": "2026-11-15T11:36:12.981Z"
+    },
+    "medium-posts": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/medium/SKILL.md",
+      "skillFolderHash": "250c057235b29caba2797554d32e9a605283c0fa",
+      "installedAt": "2026-11-15T11:36:12.981Z",
+      "updatedAt": "2026-11-15T11:36:12.981Z"
+    },
+    "meta-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/platforms/meta-ads/SKILL.md",
+      "skillFolderHash": "1a9437d1459f1937fdb01d5770a9c78a579b1550",
+      "installedAt": "2026-11-15T11:36:12.982Z",
+      "updatedAt": "2026-11-15T11:36:12.982Z"
+    },
+    "meta-description": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/description/SKILL.md",
+      "skillFolderHash": "f80a28b2bfa6bfaa1107af2fbc8261e383f91285",
+      "installedAt": "2026-11-15T11:36:12.983Z",
+      "updatedAt": "2026-11-15T11:36:12.983Z"
+    },
+    "migration-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/migration/SKILL.md",
+      "skillFolderHash": "19588159e0e1c0cac1f39ae2ca3812917da26ff3",
+      "installedAt": "2026-11-15T11:36:12.984Z",
+      "updatedAt": "2026-11-15T11:36:12.984Z"
+    },
+    "mobile-friendly": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/mobile-friendly/SKILL.md",
+      "skillFolderHash": "6d754ce5deb392db7eaa81c6f7c0b36b788d9a05",
+      "installedAt": "2026-11-15T11:36:12.985Z",
+      "updatedAt": "2026-11-15T11:36:12.985Z"
+    },
+    "native-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/formats/native-ads/SKILL.md",
+      "skillFolderHash": "66133e87a3d7f483abcb5f384f874a064cdeb20d",
+      "installedAt": "2026-11-15T11:36:12.986Z",
+      "updatedAt": "2026-11-15T11:36:12.986Z"
+    },
+    "navigation-menu-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/navigation/navigation-menu/SKILL.md",
+      "skillFolderHash": "b29a8d370f7b5fae7a92400e7bdf98538a584f66",
+      "installedAt": "2026-11-15T11:36:12.987Z",
+      "updatedAt": "2026-11-15T11:36:12.987Z"
+    },
+    "newsletter-signup-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/conversion/newsletter-signup/SKILL.md",
+      "skillFolderHash": "da5cf7107cf627e76ab840f71d83f202482d216f",
+      "installedAt": "2026-11-15T11:36:12.988Z",
+      "updatedAt": "2026-11-15T11:36:12.988Z"
+    },
+    "open-graph": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/open-graph/SKILL.md",
+      "skillFolderHash": "617c4a15ff0003210e0844e7c12a3fef3f5815d5",
+      "installedAt": "2026-11-15T11:36:12.989Z",
+      "updatedAt": "2026-11-15T11:36:12.989Z"
+    },
+    "open-source-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/commercial/open-source/SKILL.md",
+      "skillFolderHash": "3ec800a5a157b9fb9214b65532e8a60c19f1fe47",
+      "installedAt": "2026-11-15T11:36:12.990Z",
+      "updatedAt": "2026-11-15T11:36:12.990Z"
+    },
+    "outbound-links": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/outbound-links/SKILL.md",
+      "skillFolderHash": "fdc5a67c265abdb750ffd3ef85a3564b71f04c35",
+      "installedAt": "2026-11-15T11:36:12.991Z",
+      "updatedAt": "2026-11-15T11:36:12.991Z"
+    },
+    "page-metadata": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/metadata/SKILL.md",
+      "skillFolderHash": "fa8924073ee5838e54f3299f972c5f4e2883889b",
+      "installedAt": "2026-11-15T11:36:12.991Z",
+      "updatedAt": "2026-11-15T11:36:12.991Z"
+    },
+    "paid-ads-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/commercial/paid-ads/SKILL.md",
+      "skillFolderHash": "185c1ea7611cf8ad02f78a8e1de76349f5577321",
+      "installedAt": "2026-11-15T11:36:12.992Z",
+      "updatedAt": "2026-11-15T11:36:12.992Z"
+    },
+    "parasite-seo": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/parasite-seo/SKILL.md",
+      "skillFolderHash": "2d15273cab2d0a339e9f1240321abe851cf562e5",
+      "installedAt": "2026-11-15T11:36:12.993Z",
+      "updatedAt": "2026-11-15T11:36:12.993Z"
+    },
+    "pinterest-posts": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/pinterest/SKILL.md",
+      "skillFolderHash": "28a58f9cb8681ee0764be43cedfdaf2332c9eff4",
+      "installedAt": "2026-11-15T11:36:12.994Z",
+      "updatedAt": "2026-11-15T11:36:12.994Z"
+    },
+    "pmf-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/pmf/SKILL.md",
+      "skillFolderHash": "f34de854cefc056b854daadf1c29834b32a9bcee",
+      "installedAt": "2026-11-15T11:36:12.995Z",
+      "updatedAt": "2026-11-15T11:36:12.995Z"
+    },
+    "podcast-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/content/podcast/SKILL.md",
+      "skillFolderHash": "1ca1e475f95412121a3ee6bcd5bd7c85e71959ea",
+      "installedAt": "2026-11-15T11:36:12.996Z",
+      "updatedAt": "2026-11-15T11:36:12.996Z"
+    },
+    "popup-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/conversion/popup/SKILL.md",
+      "skillFolderHash": "c32329567376475a8f5fe52a610ed9d6a233e668",
+      "installedAt": "2026-11-15T11:36:12.997Z",
+      "updatedAt": "2026-11-15T11:36:12.997Z"
+    },
+    "press-coverage-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/press-coverage/SKILL.md",
+      "skillFolderHash": "46630ccb7e9cd2865139bfb2c38d6a82c8e46bc8",
+      "installedAt": "2026-11-15T11:36:12.998Z",
+      "updatedAt": "2026-11-15T11:36:12.998Z"
+    },
+    "pricing-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/pricing/SKILL.md",
+      "skillFolderHash": "eaa1ae524a16bc989d7d0de39d07b8f076f699d7",
+      "installedAt": "2026-11-15T11:36:12.999Z",
+      "updatedAt": "2026-11-15T11:36:12.999Z"
+    },
+    "privacy-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/legal/privacy/SKILL.md",
+      "skillFolderHash": "96d82e670f0cbd3cbf2abff7d3e92d998f5d9f40",
+      "installedAt": "2026-11-15T11:36:13.000Z",
+      "updatedAt": "2026-11-15T11:36:13.000Z"
+    },
+    "product-hunt-launch": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/community/product-hunt-launch/SKILL.md",
+      "skillFolderHash": "8a8d9d7d04417a59fac02efb34508d93a789b3dc",
+      "installedAt": "2026-11-15T11:36:13.001Z",
+      "updatedAt": "2026-11-15T11:36:13.001Z"
+    },
+    "product-launch": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/product-launch/SKILL.md",
+      "skillFolderHash": "84063ff56ac5fb5961117edd9188198e914dfb72",
+      "installedAt": "2026-11-15T11:36:13.001Z",
+      "updatedAt": "2026-11-15T11:36:13.001Z"
+    },
+    "products-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/products/SKILL.md",
+      "skillFolderHash": "cd7db74c180c152b4960a6b4ee26420127d05d99",
+      "installedAt": "2026-11-15T11:36:13.002Z",
+      "updatedAt": "2026-11-15T11:36:13.002Z"
+    },
+    "public-relations": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/channels/partnerships/public-relations/SKILL.md",
+      "skillFolderHash": "b2fdcbc066623ccbd89628e6e0e5ab7b9b314c5b",
+      "installedAt": "2026-11-15T11:36:13.004Z",
+      "updatedAt": "2026-11-15T11:36:13.004Z"
+    },
+    "rebranding-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/brand/rebranding/SKILL.md",
+      "skillFolderHash": "724bb4c5766f50270ac88de214709d962a08f4c8",
+      "installedAt": "2026-11-15T11:36:13.005Z",
+      "updatedAt": "2026-11-15T11:36:13.005Z"
+    },
+    "reddit-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/platforms/reddit-ads/SKILL.md",
+      "skillFolderHash": "7c36defc04edbc5e00f5071c7f73371019b0e923",
+      "installedAt": "2026-11-15T11:36:13.006Z",
+      "updatedAt": "2026-11-15T11:36:13.006Z"
+    },
+    "reddit-posts": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/reddit/SKILL.md",
+      "skillFolderHash": "63a2606edea7deefa62a26a436bffa969ef532cd",
+      "installedAt": "2026-11-15T11:36:13.007Z",
+      "updatedAt": "2026-11-15T11:36:13.007Z"
+    },
+    "refund-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/legal/refund/SKILL.md",
+      "skillFolderHash": "57ee3805a6a261e289a860da1a74f43522656725",
+      "installedAt": "2026-11-15T11:36:13.009Z",
+      "updatedAt": "2026-11-15T11:36:13.009Z"
+    },
+    "rendering-strategies": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/rendering-strategies/SKILL.md",
+      "skillFolderHash": "1f7e0480872a70c58c5f31b65712269ee533fddb",
+      "installedAt": "2026-11-15T11:36:13.010Z",
+      "updatedAt": "2026-11-15T11:36:13.010Z"
+    },
+    "research-sources": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/research-sources/SKILL.md",
+      "skillFolderHash": "d324f0e9fcbefee6e00893b301363e544d445be6",
+      "installedAt": "2026-11-15T11:36:13.011Z",
+      "updatedAt": "2026-11-15T11:36:13.011Z"
+    },
+    "resources-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/resources/SKILL.md",
+      "skillFolderHash": "b9aaaa6df4decc9d61f695141d34cd1b8ad616cf",
+      "installedAt": "2026-11-15T11:36:13.012Z",
+      "updatedAt": "2026-11-15T11:36:13.012Z"
+    },
+    "retention-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/launch/retention/SKILL.md",
+      "skillFolderHash": "75d9c3bc8f5fc5e7a9b7c03a76dbacba666378de",
+      "installedAt": "2026-11-15T11:36:13.012Z",
+      "updatedAt": "2026-11-15T11:36:13.012Z"
+    },
+    "robots-txt": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/robots/SKILL.md",
+      "skillFolderHash": "56f71dd93325ce7b68e193723c44ce6605575100",
+      "installedAt": "2026-11-15T11:36:13.013Z",
+      "updatedAt": "2026-11-15T11:36:13.013Z"
+    },
+    "schema-markup": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/schema/SKILL.md",
+      "skillFolderHash": "cfa8c387f825589378fd630a71d8aefa8977527d",
+      "installedAt": "2026-11-15T11:36:13.014Z",
+      "updatedAt": "2026-11-15T11:36:13.014Z"
+    },
+    "seo-monitoring": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/analytics/seo/seo-monitoring/SKILL.md",
+      "skillFolderHash": "dfad1d2217b3b9628d207e338d98fc3cd011ba4d",
+      "installedAt": "2026-11-15T11:36:13.016Z",
+      "updatedAt": "2026-11-15T11:36:13.016Z"
+    },
+    "seo-strategy": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/structure/seo/SKILL.md",
+      "skillFolderHash": "7484468d2975f4ac69067630aec16655616f68a7",
+      "installedAt": "2026-11-15T11:36:13.017Z",
+      "updatedAt": "2026-11-15T11:36:13.017Z"
+    },
+    "serp-features": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/serp-features/SKILL.md",
+      "skillFolderHash": "429af5e4389a8f80907282bdbe1328175664775f",
+      "installedAt": "2026-11-15T11:36:13.020Z",
+      "updatedAt": "2026-11-15T11:36:13.020Z"
+    },
+    "services-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/services/SKILL.md",
+      "skillFolderHash": "e31b1a0b0f78c831ffb27d94ce6bc05cae77f514",
+      "installedAt": "2026-11-15T11:36:13.021Z",
+      "updatedAt": "2026-11-15T11:36:13.021Z"
+    },
+    "shipping-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/legal/shipping/SKILL.md",
+      "skillFolderHash": "dfd1aea52347175b65ea280e0076676bdf6e17aa",
+      "installedAt": "2026-11-15T11:36:13.021Z",
+      "updatedAt": "2026-11-15T11:36:13.021Z"
+    },
+    "showcase-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/showcase/SKILL.md",
+      "skillFolderHash": "a2a30aa8fcdd97184f271db90773d90e001b9ab7",
+      "installedAt": "2026-11-15T11:36:13.022Z",
+      "updatedAt": "2026-11-15T11:36:13.022Z"
+    },
+    "sidebar-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/navigation/sidebar/SKILL.md",
+      "skillFolderHash": "4e2651248ec13f916bd746c1ab32590e49b47d03",
+      "installedAt": "2026-11-15T11:36:13.023Z",
+      "updatedAt": "2026-11-15T11:36:13.023Z"
+    },
+    "signup-login-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/signup-login/SKILL.md",
+      "skillFolderHash": "03769afe66fbf8e499a22feaef3dbb347e7eb4fa",
+      "installedAt": "2026-11-15T11:36:13.024Z",
+      "updatedAt": "2026-11-15T11:36:13.024Z"
+    },
+    "site-crawlability": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/crawlability/SKILL.md",
+      "skillFolderHash": "5b305540dca1e83afebd0f4017f4ecb83dc2deb3",
+      "installedAt": "2026-11-15T11:36:13.025Z",
+      "updatedAt": "2026-11-15T11:36:13.025Z"
+    },
+    "social-share-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/utility/social-share/SKILL.md",
+      "skillFolderHash": "db45c0685f71fe51c20085b5786a2a20628506cf",
+      "installedAt": "2026-11-15T11:36:13.026Z",
+      "updatedAt": "2026-11-15T11:36:13.026Z"
+    },
+    "solutions-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/solutions/SKILL.md",
+      "skillFolderHash": "5fb3a3f58dd845fff4df5a51eb6688a1e2e90421",
+      "installedAt": "2026-11-15T11:36:13.027Z",
+      "updatedAt": "2026-11-15T11:36:13.027Z"
+    },
+    "startups-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/startups/SKILL.md",
+      "skillFolderHash": "ce0112cf9cd0813953cd0def70d45f4e3d4fc075",
+      "installedAt": "2026-11-15T11:36:13.028Z",
+      "updatedAt": "2026-11-15T11:36:13.028Z"
+    },
+    "status-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/utility/status/SKILL.md",
+      "skillFolderHash": "a0abb57777f6bf2e7b61f0da2f59ae8a7d5e6509",
+      "installedAt": "2026-11-15T11:36:13.029Z",
+      "updatedAt": "2026-11-15T11:36:13.029Z"
+    },
+    "tab-accordion": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/content/tab-accordion/SKILL.md",
+      "skillFolderHash": "ad486d7ec4526963ecea90556affcf1ecdf05632",
+      "installedAt": "2026-11-15T11:36:13.030Z",
+      "updatedAt": "2026-11-15T11:36:13.030Z"
+    },
+    "template-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/template-page/SKILL.md",
+      "skillFolderHash": "b0dd96f90b3baab226a9817aa2d73661f538cea9",
+      "installedAt": "2026-11-15T11:36:13.031Z",
+      "updatedAt": "2026-11-15T11:36:13.031Z"
+    },
+    "terms-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/legal/terms/SKILL.md",
+      "skillFolderHash": "569cbc3e2503fed02fbeca6ece665f2c05e51431",
+      "installedAt": "2026-11-15T11:36:13.032Z",
+      "updatedAt": "2026-11-15T11:36:13.032Z"
+    },
+    "testimonials-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/conversion/testimonials/SKILL.md",
+      "skillFolderHash": "8d26b7649624bccfff3d1f537d5877fd4f6bd39c",
+      "installedAt": "2026-11-15T11:36:13.033Z",
+      "updatedAt": "2026-11-15T11:36:13.033Z"
+    },
+    "tiktok-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/platforms/tiktok-ads/SKILL.md",
+      "skillFolderHash": "34d3a296c90fe6527376a8d8b5910ea704b04ca8",
+      "installedAt": "2026-11-15T11:36:13.034Z",
+      "updatedAt": "2026-11-15T11:36:13.034Z"
+    },
+    "tiktok-captions": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/tiktok/SKILL.md",
+      "skillFolderHash": "440751e5e24431d0209bf3877b3e8393f3625a10",
+      "installedAt": "2026-11-15T11:36:13.035Z",
+      "updatedAt": "2026-11-15T11:36:13.035Z"
+    },
+    "title-tag": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/title/SKILL.md",
+      "skillFolderHash": "27b98727248b4e4690a8daaf7c65723dd462dc28",
+      "installedAt": "2026-11-15T11:36:13.036Z",
+      "updatedAt": "2026-11-15T11:36:13.036Z"
+    },
+    "toc-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/navigation/toc/SKILL.md",
+      "skillFolderHash": "54358b733d186991641970b20dba2c058d3bd66a",
+      "installedAt": "2026-11-15T11:36:13.037Z",
+      "updatedAt": "2026-11-15T11:36:13.037Z"
+    },
+    "tools-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/content/tools/SKILL.md",
+      "skillFolderHash": "7bdbf6940f86a947ddd7835c3d0849b4a29a31c3",
+      "installedAt": "2026-11-15T11:36:13.038Z",
+      "updatedAt": "2026-11-15T11:36:13.038Z"
+    },
+    "top-banner-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/utility/top-banner/SKILL.md",
+      "skillFolderHash": "c71fc26269d04d667fbdc8a135245cb2e1e3fd3b",
+      "installedAt": "2026-11-15T11:36:13.039Z",
+      "updatedAt": "2026-11-15T11:36:13.039Z"
+    },
+    "traffic-analysis": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/analytics/sources/traffic/SKILL.md",
+      "skillFolderHash": "04c6eea4e630c926f116be65a79154f1d5900f64",
+      "installedAt": "2026-11-15T11:36:13.040Z",
+      "updatedAt": "2026-11-15T11:36:13.040Z"
+    },
+    "translation": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/content/translation/SKILL.md",
+      "skillFolderHash": "eb2416e5df96782560fb3f18b26973de7234567c",
+      "installedAt": "2026-11-15T11:36:13.041Z",
+      "updatedAt": "2026-11-15T11:36:13.041Z"
+    },
+    "trust-badges-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/conversion/trust-badges/SKILL.md",
+      "skillFolderHash": "c57d70409b29d8bb28e412b31c6ffbcbe6132b31",
+      "installedAt": "2026-11-15T11:36:13.042Z",
+      "updatedAt": "2026-11-15T11:36:13.042Z"
+    },
+    "twitter-cards": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/twitter-cards/SKILL.md",
+      "skillFolderHash": "30a6582b6ae749111aab9781c97df9f3c0815b45",
+      "installedAt": "2026-11-15T11:36:13.045Z",
+      "updatedAt": "2026-11-15T11:36:13.045Z"
+    },
+    "twitter-x-posts": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/x/SKILL.md",
+      "skillFolderHash": "fffa068e4000bba8d0a304f556116829a341e9dd",
+      "installedAt": "2026-11-15T11:36:13.046Z",
+      "updatedAt": "2026-11-15T11:36:13.046Z"
+    },
+    "url-slug-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/components/utility/url-slug/SKILL.md",
+      "skillFolderHash": "bfbd3321c7978b92f09bfe522811f0f2cc7a3d47",
+      "installedAt": "2026-11-15T11:36:13.048Z",
+      "updatedAt": "2026-11-15T11:36:13.048Z"
+    },
+    "url-structure": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/url-structure/SKILL.md",
+      "skillFolderHash": "bd21714492af0f2e3f0ec110be532a3318d18c63",
+      "installedAt": "2026-11-15T11:36:13.049Z",
+      "updatedAt": "2026-11-15T11:36:13.049Z"
+    },
+    "use-cases-page-generator": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/pages/marketing/use-cases/SKILL.md",
+      "skillFolderHash": "9b3ecf207af34ef5d8cdd337de7ba0001987f970",
+      "installedAt": "2026-11-15T11:36:13.052Z",
+      "updatedAt": "2026-11-15T11:36:13.052Z"
+    },
+    "video-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/content/video/SKILL.md",
+      "skillFolderHash": "9b3aea703f0231c3e434c92032237b9cd72d5248",
+      "installedAt": "2026-11-15T11:36:13.053Z",
+      "updatedAt": "2026-11-15T11:36:13.053Z"
+    },
+    "video-optimization": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/on-page/video-optimization/SKILL.md",
+      "skillFolderHash": "c711f23b9f8e9157dd6e2cbbe7e3594a30b3a905",
+      "installedAt": "2026-11-15T11:36:13.054Z",
+      "updatedAt": "2026-11-15T11:36:13.054Z"
+    },
+    "visual-content": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/content/visual-content/SKILL.md",
+      "skillFolderHash": "9b5992acf40acedc21304fa5b35c1bac43558920",
+      "installedAt": "2026-11-15T11:36:13.055Z",
+      "updatedAt": "2026-11-15T11:36:13.055Z"
+    },
+    "website-structure": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/strategies/structure/website-structure/SKILL.md",
+      "skillFolderHash": "5fe34c0ee90ea2cf40a55eae7bac8747d035ef45",
+      "installedAt": "2026-11-15T11:36:13.056Z",
+      "updatedAt": "2026-11-15T11:36:13.056Z"
+    },
+    "xml-sitemap": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/seo/technical/sitemap/SKILL.md",
+      "skillFolderHash": "59b1a7bb070b36f742b566bb6515820e262c1c58",
+      "installedAt": "2026-11-15T11:36:13.058Z",
+      "updatedAt": "2026-11-15T11:36:13.058Z"
+    },
+    "youtube-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/paid-ads/platforms/youtube-ads/SKILL.md",
+      "skillFolderHash": "87de66a22235e6cb71b61b305197a1bf715ba899",
+      "installedAt": "2026-11-15T11:36:13.060Z",
+      "updatedAt": "2026-11-15T11:36:13.060Z"
+    },
+    "youtube-seo": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
+      "skillPath": "skills/platforms/youtube/SKILL.md",
+      "skillFolderHash": "376d422bdbb5b7082a842f68c3deba7f54ea822b",
+      "installedAt": "2026-11-15T11:36:13.061Z",
+      "updatedAt": "2026-11-15T11:36:13.061Z"
+    },
+    "academic-search": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "academic-search/SKILL.md",
+      "skillFolderHash": "31ff9906afa28c83cd008f5b5a2c9cc619633021",
+      "installedAt": "2026-11-15T11:36:33.363Z",
+      "updatedAt": "2026-11-15T11:36:33.363Z"
+    },
+    "ads-copywriter": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "ads-copywriter/SKILL.md",
+      "skillFolderHash": "90bb1e43b23f3849d7ac24335186e12268c6b87a",
+      "installedAt": "2026-11-15T11:36:33.365Z",
+      "updatedAt": "2026-11-15T11:36:33.365Z"
+    },
+    "ai-agent-builder": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "ai-agent-builder/SKILL.md",
+      "skillFolderHash": "a1d80bde249bccc0fd6848977b4df1f9eb0c6bf1",
+      "installedAt": "2026-11-15T11:36:33.367Z",
+      "updatedAt": "2026-11-15T11:36:33.367Z"
+    },
+    "ai-slides": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "ai-slides/SKILL.md",
+      "skillFolderHash": "72cc0ee7e38c14c63cbc72d439aea3554aaecc37",
+      "installedAt": "2026-11-15T11:36:33.369Z",
+      "updatedAt": "2026-11-15T11:36:33.369Z"
+    },
+    "airtable-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "airtable-automation/SKILL.md",
+      "skillFolderHash": "16b550d47ce076abba336ed2f9e06ed9b3a0ffc5",
+      "installedAt": "2026-11-15T11:36:33.370Z",
+      "updatedAt": "2026-11-15T11:36:33.370Z"
+    },
+    "Amazon Seller": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "amazon-seller/SKILL.md",
+      "skillFolderHash": "92d1f4d79d7641005a5794463a1b02670f994d0e",
+      "installedAt": "2026-11-15T11:36:33.372Z",
+      "updatedAt": "2026-11-15T11:36:33.372Z"
+    },
+    "Apple Shortcuts Integration": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "apple-shortcuts/SKILL.md",
+      "skillFolderHash": "84d4eecfcf8c236393b66e5fc5c47f7131f2af09",
+      "installedAt": "2026-11-15T11:36:33.373Z",
+      "updatedAt": "2026-11-15T11:36:33.373Z"
+    },
+    "Applicant Screening": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "applicant-screening/SKILL.md",
+      "skillFolderHash": "1d616dd258fffd3e3d3060584a15032f2a52738b",
+      "installedAt": "2026-11-15T11:36:33.375Z",
+      "updatedAt": "2026-11-15T11:36:33.375Z"
+    },
+    "Asana Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "asana-automation/SKILL.md",
+      "skillFolderHash": "73a4c19f6bfd7994975c6cad59d5febceed5acdf",
+      "installedAt": "2026-11-15T11:36:33.376Z",
+      "updatedAt": "2026-11-15T11:36:33.376Z"
+    },
+    "batch-convert": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "batch-convert/SKILL.md",
+      "skillFolderHash": "8d9e05139bc367594b48494fa01961c900056e04",
+      "installedAt": "2026-11-15T11:36:33.377Z",
+      "updatedAt": "2026-11-15T11:36:33.377Z"
+    },
+    "batch-processor": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "batch-processor/SKILL.md",
+      "skillFolderHash": "f6d55db6fdfd7eda73c9eb45c787f60ea1ca8545",
+      "installedAt": "2026-11-15T11:36:33.379Z",
+      "updatedAt": "2026-11-15T11:36:33.379Z"
+    },
+    "Brand Guidelines Generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "brand-guidelines/SKILL.md",
+      "skillFolderHash": "eb5f740647fc17ca19bcc5deddd08864fc0d7bd4",
+      "installedAt": "2026-11-15T11:36:33.380Z",
+      "updatedAt": "2026-11-15T11:36:33.380Z"
+    },
+    "Browser Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "browser-automation/SKILL.md",
+      "skillFolderHash": "093efef521d89ec9720038361e6e5429c85748bb",
+      "installedAt": "2026-11-15T11:36:33.381Z",
+      "updatedAt": "2026-11-15T11:36:33.381Z"
+    },
+    "calendar-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "calendar-automation/SKILL.md",
+      "skillFolderHash": "222253e511f9a3968ad4434f4bffc42c6b452a4a",
+      "installedAt": "2026-11-15T11:36:33.383Z",
+      "updatedAt": "2026-11-15T11:36:33.383Z"
+    },
+    "Changelog Generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "changelog-generator/SKILL.md",
+      "skillFolderHash": "95b1e646e618b9c6b636f5c7b59a9e6aa501d880",
+      "installedAt": "2026-11-15T11:36:33.384Z",
+      "updatedAt": "2026-11-15T11:36:33.384Z"
+    },
+    "chart-designer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "chart-designer/SKILL.md",
+      "skillFolderHash": "fb75f623165a5334df5c631e5df52a5c72bf49e6",
+      "installedAt": "2026-11-15T11:36:33.385Z",
+      "updatedAt": "2026-11-15T11:36:33.385Z"
+    },
+    "Chat with PDF": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "chat-with-pdf/SKILL.md",
+      "skillFolderHash": "f2d3fe331c04780276ab6eeed2f35a82ee2c34c8",
+      "installedAt": "2026-11-15T11:36:33.386Z",
+      "updatedAt": "2026-11-15T11:36:33.386Z"
+    },
+    "ClickUp Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "clickup-automation/SKILL.md",
+      "skillFolderHash": "d2534286b0a8965ed8d93a8f81fa12faabc29925",
+      "installedAt": "2026-11-15T11:36:33.387Z",
+      "updatedAt": "2026-11-15T11:36:33.387Z"
+    },
+    "company-research": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "company-research/SKILL.md",
+      "skillFolderHash": "1732e892a5f7636a7f0bbbed5822645abf2db954",
+      "installedAt": "2026-11-15T11:36:33.388Z",
+      "updatedAt": "2026-11-15T11:36:33.388Z"
+    },
+    "competitive-analysis": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "competitive-analysis/SKILL.md",
+      "skillFolderHash": "fa126169cb4659ca0977ad82bf7acd8847c5dfad",
+      "installedAt": "2026-11-15T11:36:33.389Z",
+      "updatedAt": "2026-11-15T11:36:33.389Z"
+    },
+    "Content Research Writer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "content-writer/SKILL.md",
+      "skillFolderHash": "af82310546858daf8fccd1d9c45fd982f7dde0e5",
+      "installedAt": "2026-11-15T11:36:33.390Z",
+      "updatedAt": "2026-11-15T11:36:33.390Z"
+    },
+    "contract-review": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "contract-review/SKILL.md",
+      "skillFolderHash": "a053368c968ba5982b182632cdbd2a8910723e5d",
+      "installedAt": "2026-11-15T11:36:33.391Z",
+      "updatedAt": "2026-11-15T11:36:33.391Z"
+    },
+    "contract-template": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "contract-template/SKILL.md",
+      "skillFolderHash": "4edfbd2bcac1d0384f428c33fb298276f0cfdcf2",
+      "installedAt": "2026-11-15T11:36:33.392Z",
+      "updatedAt": "2026-11-15T11:36:33.392Z"
+    },
+    "cover-letter": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "cover-letter/SKILL.md",
+      "skillFolderHash": "97569367a96e147ae1ee652bbf7bd84b60dc0108",
+      "installedAt": "2026-11-15T11:36:33.394Z",
+      "updatedAt": "2026-11-15T11:36:33.394Z"
+    },
+    "crm-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "crm-automation/SKILL.md",
+      "skillFolderHash": "f580bfdbc216bd2adbf4d5f1f68e9a4c7c15626b",
+      "installedAt": "2026-11-15T11:36:33.395Z",
+      "updatedAt": "2026-11-15T11:36:33.395Z"
+    },
+    "crypto-report": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "crypto-report/SKILL.md",
+      "skillFolderHash": "88cec6a3da56efc33c92cbe0c4fdebeabf5ffa12",
+      "installedAt": "2026-11-15T11:36:33.396Z",
+      "updatedAt": "2026-11-15T11:36:33.396Z"
+    },
+    "customer-success": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "customer-success/SKILL.md",
+      "skillFolderHash": "7fa920470a10c750c91182baab909b77c10915bc",
+      "installedAt": "2026-11-15T11:36:33.397Z",
+      "updatedAt": "2026-11-15T11:36:33.397Z"
+    },
+    "cv-builder": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "cv-builder/SKILL.md",
+      "skillFolderHash": "70e6c5dd1bee2bf0fc3f26bd1ca0953be491b551",
+      "installedAt": "2026-11-15T11:36:33.398Z",
+      "updatedAt": "2026-11-15T11:36:33.398Z"
+    },
+    "data-analysis": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "data-analysis/SKILL.md",
+      "skillFolderHash": "92c68c1621fd29332f4c42f18e106dd2bafc1ce1",
+      "installedAt": "2026-11-15T11:36:33.399Z",
+      "updatedAt": "2026-11-15T11:36:33.399Z"
+    },
+    "data-extractor": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "data-extractor/SKILL.md",
+      "skillFolderHash": "1e69877fa19f2d68eb02d0c45eff112870a12834",
+      "installedAt": "2026-11-15T11:36:33.400Z",
+      "updatedAt": "2026-11-15T11:36:33.400Z"
+    },
+    "data-pipeline": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "data-pipeline/SKILL.md",
+      "skillFolderHash": "e5e53795bf787d47ad81d3c9ab3379291899614a",
+      "installedAt": "2026-11-15T11:36:33.401Z",
+      "updatedAt": "2026-11-15T11:36:33.401Z"
+    },
+    "Database Sync": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "database-sync/SKILL.md",
+      "skillFolderHash": "403c3081fcffc354a6e596be26349ac0a47dce06",
+      "installedAt": "2026-11-15T11:36:33.402Z",
+      "updatedAt": "2026-11-15T11:36:33.402Z"
+    },
+    "dcf-valuation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "dcf-valuation/SKILL.md",
+      "skillFolderHash": "36c1bca0da6bf3f865fcd7eca67a820488be67d4",
+      "installedAt": "2026-11-15T11:36:33.403Z",
+      "updatedAt": "2026-11-15T11:36:33.403Z"
+    },
+    "deep-research": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "deep-research/SKILL.md",
+      "skillFolderHash": "bb112b13a85b786fa8f3672e1e2c6f3058e4de67",
+      "installedAt": "2026-11-15T11:36:33.404Z",
+      "updatedAt": "2026-11-15T11:36:33.404Z"
+    },
+    "dev-slides": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "dev-slides/SKILL.md",
+      "skillFolderHash": "1d5df1acfb8c572225460e4281b7f6a5a77f94c8",
+      "installedAt": "2026-11-15T11:36:33.405Z",
+      "updatedAt": "2026-11-15T11:36:33.405Z"
+    },
+    "devops-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "devops-automation/SKILL.md",
+      "skillFolderHash": "53bc5ff61c866544660a9b98976d7e0d7dc91ccd",
+      "installedAt": "2026-11-15T11:36:33.406Z",
+      "updatedAt": "2026-11-15T11:36:33.406Z"
+    },
+    "diagram-creator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "diagram-creator/SKILL.md",
+      "skillFolderHash": "7a5954abf427ff45c1898486e8d94167e562e1ca",
+      "installedAt": "2026-11-15T11:36:33.407Z",
+      "updatedAt": "2026-11-15T11:36:33.407Z"
+    },
+    "discord-bot": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "discord-bot/SKILL.md",
+      "skillFolderHash": "973696205da138faf19f3354ed928e281dec40dd",
+      "installedAt": "2026-11-15T11:36:33.408Z",
+      "updatedAt": "2026-11-15T11:36:33.408Z"
+    },
+    "doc-parser": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "doc-parser/SKILL.md",
+      "skillFolderHash": "5bc77fb7d9bce09cf49691f6eeb0b4d986f1355e",
+      "installedAt": "2026-11-15T11:36:33.409Z",
+      "updatedAt": "2026-11-15T11:36:33.409Z"
+    },
+    "doc-pipeline": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "doc-pipeline/SKILL.md",
+      "skillFolderHash": "d29abb7de721a9ea21cb5f9e4a5f7ffdf856d63e",
+      "installedAt": "2026-11-15T11:36:33.410Z",
+      "updatedAt": "2026-11-15T11:36:33.410Z"
+    },
+    "DocuSign Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "docusign-automation/SKILL.md",
+      "skillFolderHash": "7a8d15313852f0c2e3618e8aea6ea868b783af75",
+      "installedAt": "2026-11-15T11:36:33.411Z",
+      "updatedAt": "2026-11-15T11:36:33.411Z"
+    },
+    "docx-manipulation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "docx-manipulation/SKILL.md",
+      "skillFolderHash": "943ef6d9d45964b6c9d15bb6ff4643f6d5328202",
+      "installedAt": "2026-11-15T11:36:33.412Z",
+      "updatedAt": "2026-11-15T11:36:33.412Z"
+    },
+    "Email Classifier": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "email-classifier/SKILL.md",
+      "skillFolderHash": "6eb25dcbfb80bd0b0f3e5ca2a9fa8e035312a821",
+      "installedAt": "2026-11-15T11:36:33.413Z",
+      "updatedAt": "2026-11-15T11:36:33.413Z"
+    },
+    "email-drafter": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "email-drafter/SKILL.md",
+      "skillFolderHash": "75b70ecd430d1d0df163d4de92a22c7a8d6500cd",
+      "installedAt": "2026-11-15T11:36:33.414Z",
+      "updatedAt": "2026-11-15T11:36:33.414Z"
+    },
+    "ETL Pipeline": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "etl-pipeline/SKILL.md",
+      "skillFolderHash": "254926db66318ca53b9e957950a9dd09e8737608",
+      "installedAt": "2026-11-15T11:36:33.421Z",
+      "updatedAt": "2026-11-15T11:36:33.421Z"
+    },
+    "excel-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "excel-automation/SKILL.md",
+      "skillFolderHash": "6b782ba55a18abcb612a0b1ae06a5b970be57a2e",
+      "installedAt": "2026-11-15T11:36:33.422Z",
+      "updatedAt": "2026-11-15T11:36:33.422Z"
+    },
+    "Expense Tracker": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "expense-tracker/SKILL.md",
+      "skillFolderHash": "c9e0e7b1c29a3e7d00fbd88ea53da50152cce0a5",
+      "installedAt": "2026-11-15T11:36:33.423Z",
+      "updatedAt": "2026-11-15T11:36:33.423Z"
+    },
+    "expense-report": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "expense-report/SKILL.md",
+      "skillFolderHash": "eb05aefac86296a88c3550f1502194899810add1",
+      "installedAt": "2026-11-15T11:36:33.424Z",
+      "updatedAt": "2026-11-15T11:36:33.424Z"
+    },
+    "Facebook/Meta Ads": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "facebook-ads/SKILL.md",
+      "skillFolderHash": "4f5cd99dd171601ff3d8a758325cf189d4d1afb1",
+      "installedAt": "2026-11-15T11:36:33.425Z",
+      "updatedAt": "2026-11-15T11:36:33.425Z"
+    },
+    "File Organizer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "file-organizer/SKILL.md",
+      "skillFolderHash": "36f9ba318828e98fe22841312cd10c56f2ffae25",
+      "installedAt": "2026-11-15T11:36:33.426Z",
+      "updatedAt": "2026-11-15T11:36:33.426Z"
+    },
+    "financial-modeling": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "financial-modeling/SKILL.md",
+      "skillFolderHash": "080ffe562126d5cea9da4a462e8609fe99eece67",
+      "installedAt": "2026-11-15T11:36:33.427Z",
+      "updatedAt": "2026-11-15T11:36:33.427Z"
+    },
+    "form-builder": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "form-builder/SKILL.md",
+      "skillFolderHash": "4e2612f10ad6dea3ca3eeb6a490959683af04d5a",
+      "installedAt": "2026-11-15T11:36:33.428Z",
+      "updatedAt": "2026-11-15T11:36:33.428Z"
+    },
+    "gmail-workflows": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "gmail-workflows/SKILL.md",
+      "skillFolderHash": "f744e341e632c7ddf01c6a84cf6985f15198c5aa",
+      "installedAt": "2026-11-15T11:36:33.429Z",
+      "updatedAt": "2026-11-15T11:36:33.429Z"
+    },
+    "google-ads-manager": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "google-ads-manager/SKILL.md",
+      "skillFolderHash": "466653091e9fee37bf36af8a919de2e1cd2e3df8",
+      "installedAt": "2026-11-15T11:36:33.430Z",
+      "updatedAt": "2026-11-15T11:36:33.430Z"
+    },
+    "Home Assistant Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "home-assistant/SKILL.md",
+      "skillFolderHash": "df219abd7ecb28c949161d315126ac31295405ef",
+      "installedAt": "2026-11-15T11:36:33.431Z",
+      "updatedAt": "2026-11-15T11:36:33.431Z"
+    },
+    "hr-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "hr-automation/SKILL.md",
+      "skillFolderHash": "afa48fa2cce01740b8a777147662bd2bbf003825",
+      "installedAt": "2026-11-15T11:36:33.432Z",
+      "updatedAt": "2026-11-15T11:36:33.432Z"
+    },
+    "html-slides": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "html-slides/SKILL.md",
+      "skillFolderHash": "e02953a5e3a1f6544e076007880ecd85a65d38f3",
+      "installedAt": "2026-11-15T11:36:33.433Z",
+      "updatedAt": "2026-11-15T11:36:33.433Z"
+    },
+    "html-to-ppt": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "html-to-ppt/SKILL.md",
+      "skillFolderHash": "9ccaba0209aa3cf6f44ff8c0243b7931419eefbc",
+      "installedAt": "2026-11-15T11:36:33.434Z",
+      "updatedAt": "2026-11-15T11:36:33.434Z"
+    },
+    "image-generation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "image-generation/SKILL.md",
+      "skillFolderHash": "05cc4570edb2e080573c51e4d57e4613b4b84db6",
+      "installedAt": "2026-11-15T11:36:33.435Z",
+      "updatedAt": "2026-11-15T11:36:33.435Z"
+    },
+    "infographic": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "infographic/SKILL.md",
+      "skillFolderHash": "98582840e1b2dbb628e1f3b5a98f2a7ea148bf31",
+      "installedAt": "2026-11-15T11:36:33.436Z",
+      "updatedAt": "2026-11-15T11:36:33.436Z"
+    },
+    "Intercom Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "intercom-automation/SKILL.md",
+      "skillFolderHash": "77fc5c68b129bcdf2c50e4dfe58552eca28db97d",
+      "installedAt": "2026-11-15T11:36:33.437Z",
+      "updatedAt": "2026-11-15T11:36:33.437Z"
+    },
+    "investment-memo": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "investment-memo/SKILL.md",
+      "skillFolderHash": "1c4c04e9be72e50cabf0bfd067517428d18a772f",
+      "installedAt": "2026-11-15T11:36:33.438Z",
+      "updatedAt": "2026-11-15T11:36:33.438Z"
+    },
+    "Invoice Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "invoice-automation/SKILL.md",
+      "skillFolderHash": "d04bf6e3aeb579e7a6d7322f805ffc819bd1a77c",
+      "installedAt": "2026-11-15T11:36:33.439Z",
+      "updatedAt": "2026-11-15T11:36:33.439Z"
+    },
+    "Invoice Organizer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "invoice-organizer/SKILL.md",
+      "skillFolderHash": "d54830739ac6111ad0a19b913b4049f62ae01724",
+      "installedAt": "2026-11-15T11:36:33.440Z",
+      "updatedAt": "2026-11-15T11:36:33.440Z"
+    },
+    "invoice-generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "invoice-generator/SKILL.md",
+      "skillFolderHash": "e6d2dbad91a35c9b03c2ce2294e7b4a9948a08dd",
+      "installedAt": "2026-11-15T11:36:33.441Z",
+      "updatedAt": "2026-11-15T11:36:33.441Z"
+    },
+    "invoice-template": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "invoice-template/SKILL.md",
+      "skillFolderHash": "72f5b38e73335d307dfa296db0a3c7f50e33d8a8",
+      "installedAt": "2026-11-15T11:36:33.442Z",
+      "updatedAt": "2026-11-15T11:36:33.442Z"
+    },
+    "Jira Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "jira-automation/SKILL.md",
+      "skillFolderHash": "406f19e0b6cb2eebea0e017f2e67de8aac9154b8",
+      "installedAt": "2026-11-15T11:36:33.443Z",
+      "updatedAt": "2026-11-15T11:36:33.443Z"
+    },
+    "Job Description Generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "job-description/SKILL.md",
+      "skillFolderHash": "f16c1a32d0efb29939c80cba7a162209c47de6fc",
+      "installedAt": "2026-11-15T11:36:33.444Z",
+      "updatedAt": "2026-11-15T11:36:33.444Z"
+    },
+    "layout-analyzer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "layout-analyzer/SKILL.md",
+      "skillFolderHash": "39c2883d530fcb60b06b22f77390d27f7b7b9fc5",
+      "installedAt": "2026-11-15T11:36:33.445Z",
+      "updatedAt": "2026-11-15T11:36:33.445Z"
+    },
+    "Lead Qualification": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "lead-qualification/SKILL.md",
+      "skillFolderHash": "91049e93b7bc339521d3ad12f087fc62c1b71c73",
+      "installedAt": "2026-11-15T11:36:33.446Z",
+      "updatedAt": "2026-11-15T11:36:33.446Z"
+    },
+    "Lead Research Assistant": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "lead-research/SKILL.md",
+      "skillFolderHash": "b1127f0723963e7d6e58612129c07607f39a52f2",
+      "installedAt": "2026-11-15T11:36:33.447Z",
+      "updatedAt": "2026-11-15T11:36:33.447Z"
+    },
+    "lead-routing": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "lead-routing/SKILL.md",
+      "skillFolderHash": "0be59f393d7e488039a3e7d488050f1b7ea07d56",
+      "installedAt": "2026-11-15T11:36:33.448Z",
+      "updatedAt": "2026-11-15T11:36:33.448Z"
+    },
+    "Linear Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "linear-automation/SKILL.md",
+      "skillFolderHash": "710e4ac4c086daad416aa8c9dca6f92be4bc55b5",
+      "installedAt": "2026-11-15T11:36:33.449Z",
+      "updatedAt": "2026-11-15T11:36:33.449Z"
+    },
+    "LinkedIn Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "linkedin-automation/SKILL.md",
+      "skillFolderHash": "8418d9e07c8763a66071e7c996e2371f9d88d71b",
+      "installedAt": "2026-11-15T11:36:33.450Z",
+      "updatedAt": "2026-11-15T11:36:33.450Z"
+    },
+    "Mailchimp Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "mailchimp-automation/SKILL.md",
+      "skillFolderHash": "7ec3e78d627d754c269f34d34bcccad61afb9964",
+      "installedAt": "2026-11-15T11:36:33.451Z",
+      "updatedAt": "2026-11-15T11:36:33.451Z"
+    },
+    "mcp-hub": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "mcp-hub/SKILL.md",
+      "skillFolderHash": "77e7fd4cda25b3f6e5b2b978323ffd0a18d43700",
+      "installedAt": "2026-11-15T11:36:33.452Z",
+      "updatedAt": "2026-11-15T11:36:33.452Z"
+    },
+    "md-slides": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "md-slides/SKILL.md",
+      "skillFolderHash": "98bbdcfbb70ace7dd088def7760cf4fa99db3011",
+      "installedAt": "2026-11-15T11:36:33.453Z",
+      "updatedAt": "2026-11-15T11:36:33.453Z"
+    },
+    "md-to-office": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "md-to-office/SKILL.md",
+      "skillFolderHash": "dc8db1449daee7ea8230db7bee82a83f9ed5fbb5",
+      "installedAt": "2026-11-15T11:36:33.454Z",
+      "updatedAt": "2026-11-15T11:36:33.454Z"
+    },
+    "meeting-notes": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "meeting-notes/SKILL.md",
+      "skillFolderHash": "7b2d0fa1e458a2e60e746004380f0a37018c4cfb",
+      "installedAt": "2026-11-15T11:36:33.455Z",
+      "updatedAt": "2026-11-15T11:36:33.455Z"
+    },
+    "Microsoft Teams Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "microsoft-teams/SKILL.md",
+      "skillFolderHash": "83cfe7892fc484b6fa690fa15718738bff3adb84",
+      "installedAt": "2026-11-15T11:36:33.456Z",
+      "updatedAt": "2026-11-15T11:36:33.456Z"
+    },
+    "Monday.com Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "monday-automation/SKILL.md",
+      "skillFolderHash": "d7ce31a10530a1581f2186a1edc2c06d6d871afe",
+      "installedAt": "2026-11-15T11:36:33.457Z",
+      "updatedAt": "2026-11-15T11:36:33.457Z"
+    },
+    "n8n-workflow": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "n8n-workflow/SKILL.md",
+      "skillFolderHash": "75feda3f43d1e11e411897c6ad9f811f1f751e51",
+      "installedAt": "2026-11-15T11:36:33.458Z",
+      "updatedAt": "2026-11-15T11:36:33.458Z"
+    },
+    "nda-generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "nda-generator/SKILL.md",
+      "skillFolderHash": "1059f240bded7c1295cffb50d48a895ad3702d06",
+      "installedAt": "2026-11-15T11:36:33.459Z",
+      "updatedAt": "2026-11-15T11:36:33.459Z"
+    },
+    "news-monitor": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "news-monitor/SKILL.md",
+      "skillFolderHash": "b38f3673f9050aadfa3405157d9c67216e734401",
+      "installedAt": "2026-11-15T11:36:33.462Z",
+      "updatedAt": "2026-11-15T11:36:33.462Z"
+    },
+    "notion-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "notion-automation/SKILL.md",
+      "skillFolderHash": "fdc78c8f7eae77e12548eed7cd27ccbd48c1f569",
+      "installedAt": "2026-11-15T11:36:33.465Z",
+      "updatedAt": "2026-11-15T11:36:33.465Z"
+    },
+    "Obsidian Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "obsidian-automation/SKILL.md",
+      "skillFolderHash": "8d9078ad91adb79c1909e20053d12d7e1b3e348c",
+      "installedAt": "2026-11-15T11:36:33.466Z",
+      "updatedAt": "2026-11-15T11:36:33.466Z"
+    },
+    "Offer Letter Generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "offer-letter/SKILL.md",
+      "skillFolderHash": "a01af7a9bd2b097eb3db81ea04a060812e13257f",
+      "installedAt": "2026-11-15T11:36:33.467Z",
+      "updatedAt": "2026-11-15T11:36:33.467Z"
+    },
+    "office-mcp": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "office-mcp/SKILL.md",
+      "skillFolderHash": "0da39797404bf2687b1f7d499bdd12d0ec1d406f",
+      "installedAt": "2026-11-15T11:36:33.468Z",
+      "updatedAt": "2026-11-15T11:36:33.468Z"
+    },
+    "office-to-md": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "office-to-md/SKILL.md",
+      "skillFolderHash": "cc5493e9527f92123fef43f7a1688061b34a2420",
+      "installedAt": "2026-11-15T11:36:33.469Z",
+      "updatedAt": "2026-11-15T11:36:33.469Z"
+    },
+    "PDF Compress": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-compress/SKILL.md",
+      "skillFolderHash": "c18f78c6bcfc8448df73d85863137331a7356107",
+      "installedAt": "2026-11-15T11:36:33.470Z",
+      "updatedAt": "2026-11-15T11:36:33.470Z"
+    },
+    "PDF Converter": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-converter/SKILL.md",
+      "skillFolderHash": "8335900f08c45da78dabe641e10eff4cf2b088a2",
+      "installedAt": "2026-11-15T11:36:33.471Z",
+      "updatedAt": "2026-11-15T11:36:33.471Z"
+    },
+    "PDF Form Filler": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-form-filler/SKILL.md",
+      "skillFolderHash": "fcc6aa9d8a1b1d196e1e11800d97ae38bc71f438",
+      "installedAt": "2026-11-15T11:36:33.472Z",
+      "updatedAt": "2026-11-15T11:36:33.472Z"
+    },
+    "PDF Merge & Split": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-merge-split/SKILL.md",
+      "skillFolderHash": "411dc40ac553bce5b9a59334aa8b264633437553",
+      "installedAt": "2026-11-15T11:36:33.473Z",
+      "updatedAt": "2026-11-15T11:36:33.473Z"
+    },
+    "PDF OCR Extraction": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-ocr/SKILL.md",
+      "skillFolderHash": "bb0986ff082b26845f0cd5bda21422ec2fd26fb2",
+      "installedAt": "2026-11-15T11:36:33.475Z",
+      "updatedAt": "2026-11-15T11:36:33.475Z"
+    },
+    "PDF Watermark": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-watermark/SKILL.md",
+      "skillFolderHash": "e278f2a1f286e486a456bb1f007b75dba4415957",
+      "installedAt": "2026-11-15T11:36:33.476Z",
+      "updatedAt": "2026-11-15T11:36:33.476Z"
+    },
+    "pdf-extraction": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-extraction/SKILL.md",
+      "skillFolderHash": "a9e1372465393214557768f2ca1dccf2c8d2fa36",
+      "installedAt": "2026-11-15T11:36:33.477Z",
+      "updatedAt": "2026-11-15T11:36:33.477Z"
+    },
+    "pdf-to-docx": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pdf-to-docx/SKILL.md",
+      "skillFolderHash": "252e7d16d97b12811379fa35774c63a8d66dbd95",
+      "installedAt": "2026-11-15T11:36:33.478Z",
+      "updatedAt": "2026-11-15T11:36:33.478Z"
+    },
+    "Pipedrive Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pipedrive-automation/SKILL.md",
+      "skillFolderHash": "a205723172ae0ab632d66090bcaad1f630bfed81",
+      "installedAt": "2026-11-15T11:36:33.479Z",
+      "updatedAt": "2026-11-15T11:36:33.479Z"
+    },
+    "Podcast Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "podcast-automation/SKILL.md",
+      "skillFolderHash": "ee24496a64c1fc89210d5e6286494f9fa491fb4f",
+      "installedAt": "2026-11-15T11:36:33.480Z",
+      "updatedAt": "2026-11-15T11:36:33.480Z"
+    },
+    "ppt-visual": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "ppt-visual/SKILL.md",
+      "skillFolderHash": "4d2ca256790cb2820ac08b150b5e4901dce87bba",
+      "installedAt": "2026-11-15T11:36:33.481Z",
+      "updatedAt": "2026-11-15T11:36:33.481Z"
+    },
+    "pptx-manipulation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "pptx-manipulation/SKILL.md",
+      "skillFolderHash": "227ff3af53c31d942c60deb8ea9ae50b4e781fca",
+      "installedAt": "2026-11-15T11:36:33.482Z",
+      "updatedAt": "2026-11-15T11:36:33.482Z"
+    },
+    "proposal-writer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "proposal-writer/SKILL.md",
+      "skillFolderHash": "b74a5fdcb0081ebab428d3ce6b17f4b37f948c59",
+      "installedAt": "2026-11-15T11:36:33.483Z",
+      "updatedAt": "2026-11-15T11:36:33.483Z"
+    },
+    "QuickBooks Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "quickbooks-automation/SKILL.md",
+      "skillFolderHash": "ae249c7bc88215ada2cd699fea5fa3a815c8fa3e",
+      "installedAt": "2026-11-15T11:36:33.484Z",
+      "updatedAt": "2026-11-15T11:36:33.484Z"
+    },
+    "report-generator": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "report-generator/SKILL.md",
+      "skillFolderHash": "6a555269da7ad338fd558f5017f1232b07b93a29",
+      "installedAt": "2026-11-15T11:36:33.486Z",
+      "updatedAt": "2026-11-15T11:36:33.486Z"
+    },
+    "resume-tailor": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "resume-tailor/SKILL.md",
+      "skillFolderHash": "073aa6e01c6deca510e3a288c619902633f249ae",
+      "installedAt": "2026-11-15T11:36:33.487Z",
+      "updatedAt": "2026-11-15T11:36:33.487Z"
+    },
+    "saas-metrics": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "saas-metrics/SKILL.md",
+      "skillFolderHash": "ff9b9331b7a607561c02e1e86d2c19469b8f8215",
+      "installedAt": "2026-11-15T11:36:33.488Z",
+      "updatedAt": "2026-11-15T11:36:33.488Z"
+    },
+    "Security Monitoring": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "security-monitoring/SKILL.md",
+      "skillFolderHash": "cdcaf3c73253b5f4d5f8cf47abefb2b14bb05d3c",
+      "installedAt": "2026-11-15T11:36:33.489Z",
+      "updatedAt": "2026-11-15T11:36:33.489Z"
+    },
+    "seo-optimizer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "seo-optimizer/SKILL.md",
+      "skillFolderHash": "c9e3ea3aa0c26fa213025ab677ef488f6f515b00",
+      "installedAt": "2026-11-15T11:36:33.490Z",
+      "updatedAt": "2026-11-15T11:36:33.490Z"
+    },
+    "sheets-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "sheets-automation/SKILL.md",
+      "skillFolderHash": "e89c57cda437e56ff559608e3023dc72d64fab75",
+      "installedAt": "2026-11-15T11:36:33.491Z",
+      "updatedAt": "2026-11-15T11:36:33.491Z"
+    },
+    "shopify-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "shopify-automation/SKILL.md",
+      "skillFolderHash": "163df0e767090e0ecd2eb881ab33e4630641e054",
+      "installedAt": "2026-11-15T11:36:33.492Z",
+      "updatedAt": "2026-11-15T11:36:33.492Z"
+    },
+    "skill-name": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "_template/SKILL.md",
+      "skillFolderHash": "77dd15eaf86f0ca0fc869fc5cfe86a8831cd1011",
+      "installedAt": "2026-11-15T11:36:33.493Z",
+      "updatedAt": "2026-11-15T11:36:33.493Z"
+    },
+    "slack-workflows": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "slack-workflows/SKILL.md",
+      "skillFolderHash": "65ffb2cd02b542c624539ab9363f3ffb7b4fa270",
+      "installedAt": "2026-11-15T11:36:33.494Z",
+      "updatedAt": "2026-11-15T11:36:33.494Z"
+    },
+    "smart-ocr": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "smart-ocr/SKILL.md",
+      "skillFolderHash": "e13bd7e914c0ef114d236c5e9b5898a188475942",
+      "installedAt": "2026-11-15T11:36:33.495Z",
+      "updatedAt": "2026-11-15T11:36:33.495Z"
+    },
+    "social-publisher": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "social-publisher/SKILL.md",
+      "skillFolderHash": "3975712a5cdd49baa6645cc22beec0ba549561c3",
+      "installedAt": "2026-11-15T11:36:33.496Z",
+      "updatedAt": "2026-11-15T11:36:33.496Z"
+    },
+    "Spotify Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "spotify-automation/SKILL.md",
+      "skillFolderHash": "5010a6d1344f725c6d5109034e51486fd88020cf",
+      "installedAt": "2026-11-15T11:36:33.497Z",
+      "updatedAt": "2026-11-15T11:36:33.497Z"
+    },
+    "stock-analysis": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "stock-analysis/SKILL.md",
+      "skillFolderHash": "cb0a676ddc7077629439c8bb00d0ae723d988d1e",
+      "installedAt": "2026-11-15T11:36:33.498Z",
+      "updatedAt": "2026-11-15T11:36:33.498Z"
+    },
+    "Stripe Payments": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "stripe-payments/SKILL.md",
+      "skillFolderHash": "964617aadbfcad7f26d68884da7d793a5de7fd5a",
+      "installedAt": "2026-11-15T11:36:33.499Z",
+      "updatedAt": "2026-11-15T11:36:33.499Z"
+    },
+    "subscription-management": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "subscription-management/SKILL.md",
+      "skillFolderHash": "239865c7f25d18becbb9a9374938083e383840d2",
+      "installedAt": "2026-11-15T11:36:33.501Z",
+      "updatedAt": "2026-11-15T11:36:33.501Z"
+    },
+    "Suspicious Email Analyzer": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "suspicious-email/SKILL.md",
+      "skillFolderHash": "517cfe40195279e3ffb5ff852ff516693411a587",
+      "installedAt": "2026-11-15T11:36:33.502Z",
+      "updatedAt": "2026-11-15T11:36:33.502Z"
+    },
+    "table-extractor": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "table-extractor/SKILL.md",
+      "skillFolderHash": "aefc7ebc67a69672578b24877af888dde238fe8c",
+      "installedAt": "2026-11-15T11:36:33.503Z",
+      "updatedAt": "2026-11-15T11:36:33.503Z"
+    },
+    "telegram-bot": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "telegram-bot/SKILL.md",
+      "skillFolderHash": "04ebb5ef92c88685826ace1ae2e9a9ea543513c6",
+      "installedAt": "2026-11-15T11:36:33.504Z",
+      "updatedAt": "2026-11-15T11:36:33.504Z"
+    },
+    "template-engine": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "template-engine/SKILL.md",
+      "skillFolderHash": "55c305a4274a4fcd866b3df8c01ca47fecfae4b5",
+      "installedAt": "2026-11-15T11:36:33.506Z",
+      "updatedAt": "2026-11-15T11:36:33.506Z"
+    },
+    "tiktok-marketing": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "tiktok-marketing/SKILL.md",
+      "skillFolderHash": "c259045e71e7d63c24a93e37d694983c2fbe6fdb",
+      "installedAt": "2026-11-15T11:36:33.508Z",
+      "updatedAt": "2026-11-15T11:36:33.508Z"
+    },
+    "Transcription Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "transcription-automation/SKILL.md",
+      "skillFolderHash": "cd2f29c17dfaefb5f255e82d397a756dd72a5661",
+      "installedAt": "2026-11-15T11:36:33.510Z",
+      "updatedAt": "2026-11-15T11:36:33.510Z"
+    },
+    "Trello Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "trello-automation/SKILL.md",
+      "skillFolderHash": "32a688f03cde43d3bd2ef4cdcdd407fb3db0bfe3",
+      "installedAt": "2026-11-15T11:36:33.511Z",
+      "updatedAt": "2026-11-15T11:36:33.511Z"
+    },
+    "Twilio SMS Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "twilio-sms/SKILL.md",
+      "skillFolderHash": "028e10d3238088630502f328ddec90ab10ce1aa3",
+      "installedAt": "2026-11-15T11:36:33.512Z",
+      "updatedAt": "2026-11-15T11:36:33.512Z"
+    },
+    "Twitter/X Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "twitter-automation/SKILL.md",
+      "skillFolderHash": "9bad4f561398bc617c0c9ffbd992b85fe9118a97",
+      "installedAt": "2026-11-15T11:36:33.513Z",
+      "updatedAt": "2026-11-15T11:36:33.513Z"
+    },
+    "Weather Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "weather-automation/SKILL.md",
+      "skillFolderHash": "2a3de55edab71462984b004f2c86bf2df2a1875d",
+      "installedAt": "2026-11-15T11:36:33.515Z",
+      "updatedAt": "2026-11-15T11:36:33.515Z"
+    },
+    "web-search": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "web-search/SKILL.md",
+      "skillFolderHash": "5251cdec3afcb97b9b8bb55c28eb34229ccc1551",
+      "installedAt": "2026-11-15T11:36:33.516Z",
+      "updatedAt": "2026-11-15T11:36:33.516Z"
+    },
+    "Webhook Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "webhook-automation/SKILL.md",
+      "skillFolderHash": "22dc640fa85f5a4b7e93b727e10ff9cbd646e2d3",
+      "installedAt": "2026-11-15T11:36:33.517Z",
+      "updatedAt": "2026-11-15T11:36:33.517Z"
+    },
+    "weekly-report": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "weekly-report/SKILL.md",
+      "skillFolderHash": "89cdd25234fedc41303b307b3661c720ccc16115",
+      "installedAt": "2026-11-15T11:36:33.518Z",
+      "updatedAt": "2026-11-15T11:36:33.518Z"
+    },
+    "whatsapp-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "whatsapp-automation/SKILL.md",
+      "skillFolderHash": "af4070273eef6fa3f9a8f81c857cbd4520bcd9e7",
+      "installedAt": "2026-11-15T11:36:33.519Z",
+      "updatedAt": "2026-11-15T11:36:33.519Z"
+    },
+    "WooCommerce Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "woocommerce-automation/SKILL.md",
+      "skillFolderHash": "74d83c9c53635b7f966083ceacb32cf06f2646e1",
+      "installedAt": "2026-11-15T11:36:33.520Z",
+      "updatedAt": "2026-11-15T11:36:33.520Z"
+    },
+    "xlsx-manipulation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "xlsx-manipulation/SKILL.md",
+      "skillFolderHash": "16ef1ba659fa65d286a8c30ee02ff8644a8236e9",
+      "installedAt": "2026-11-15T11:36:33.521Z",
+      "updatedAt": "2026-11-15T11:36:33.521Z"
+    },
+    "YouTube Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "youtube-automation/SKILL.md",
+      "skillFolderHash": "c7d743c82a85725b82539f40e48f98caccdafa83",
+      "installedAt": "2026-11-15T11:36:33.522Z",
+      "updatedAt": "2026-11-15T11:36:33.522Z"
+    },
+    "Zendesk Automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "skillPath": "zendesk-automation/SKILL.md",
+      "skillFolderHash": "4cc3295cba62f844b4c348998df57e7f6c98d8ca",
+      "installedAt": "2026-11-15T11:36:33.523Z",
+      "updatedAt": "2026-11-15T11:36:33.523Z"
     }
   },
   "dismissed": {

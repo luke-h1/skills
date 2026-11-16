@@ -5356,6 +5356,176 @@
       "skillFolderHash": "4cc3295cba62f844b4c348998df57e7f6c98d8ca",
       "installedAt": "2026-11-15T11:36:33.523Z",
       "updatedAt": "2026-11-15T11:36:33.523Z"
+    },
+    "appeeky-spec": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec/SKILL.md",
+      "skillFolderHash": "59b9bea44548492d50cd45de5c56fb3b70995606",
+      "installedAt": "2026-11-16T12:40:27.449Z",
+      "updatedAt": "2026-11-16T12:40:27.449Z"
+    },
+    "appeeky-spec-ads": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-ads/SKILL.md",
+      "skillFolderHash": "6ecfa5d1a24f032471708e8754d19a90f357e36a",
+      "installedAt": "2026-11-16T12:40:27.452Z",
+      "updatedAt": "2026-11-16T12:40:27.452Z"
+    },
+    "appeeky-spec-attribution": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-attribution/SKILL.md",
+      "skillFolderHash": "0cc349752e8d7137c6b4d09c8d03729586ce42c1",
+      "installedAt": "2026-11-16T12:40:27.454Z",
+      "updatedAt": "2026-11-16T12:40:27.454Z"
+    },
+    "appeeky-spec-automation": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-automation/SKILL.md",
+      "skillFolderHash": "b6bb7302e51c9980b481bb475964f90623cd63aa",
+      "installedAt": "2026-11-16T12:40:27.456Z",
+      "updatedAt": "2026-11-16T12:40:27.456Z"
+    },
+    "appeeky-spec-cofounder": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-cofounder/SKILL.md",
+      "skillFolderHash": "84d51f8f7600a155a93c46f9f065646a82ae1921",
+      "installedAt": "2026-11-16T12:40:27.457Z",
+      "updatedAt": "2026-11-16T12:40:27.457Z"
+    },
+    "appeeky-spec-competitors": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-competitors/SKILL.md",
+      "skillFolderHash": "ad279c0034ae5e96e54080b1402f9f37fff6aa45",
+      "installedAt": "2026-11-16T12:40:27.459Z",
+      "updatedAt": "2026-11-16T12:40:27.459Z"
+    },
+    "appeeky-spec-experiments": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-experiments/SKILL.md",
+      "skillFolderHash": "43995c7fbfd2f4c29b23cc67dd893301e54c0692",
+      "installedAt": "2026-11-16T12:40:27.461Z",
+      "updatedAt": "2026-11-16T12:40:27.461Z"
+    },
+    "appeeky-spec-localize": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-localize/SKILL.md",
+      "skillFolderHash": "77049a3843ef7bac62af0709093e163581d0c3da",
+      "installedAt": "2026-11-16T12:40:27.463Z",
+      "updatedAt": "2026-11-16T12:40:27.463Z"
+    },
+    "appeeky-spec-review": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-review/SKILL.md",
+      "skillFolderHash": "2d55d273beeddd7f4405494a01e6f59752ccda2e",
+      "installedAt": "2026-11-16T12:40:27.465Z",
+      "updatedAt": "2026-11-16T12:40:27.465Z"
+    },
+    "appeeky-spec-reviews": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-reviews/SKILL.md",
+      "skillFolderHash": "af022f6ddc22c708c955e9f06b56115ec4b35ec4",
+      "installedAt": "2026-11-16T12:40:27.466Z",
+      "updatedAt": "2026-11-16T12:40:27.466Z"
+    },
+    "appeeky-spec-screenshots": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-screenshots/SKILL.md",
+      "skillFolderHash": "96c6e693d6d21a846dfbea80e0bc9ef26ba183b2",
+      "installedAt": "2026-11-16T12:40:27.467Z",
+      "updatedAt": "2026-11-16T12:40:27.467Z"
+    },
+    "appeeky-spec-seo": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-seo/SKILL.md",
+      "skillFolderHash": "8546cb45bd6fced619d504afc84db766774f7b24",
+      "installedAt": "2026-11-16T12:40:27.470Z",
+      "updatedAt": "2026-11-16T12:40:27.470Z"
+    },
+    "appeeky-spec-server": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-server/SKILL.md",
+      "skillFolderHash": "4f97f8a4ee75ad554a98720ae958fd8fc0273cd2",
+      "installedAt": "2026-11-16T12:40:27.472Z",
+      "updatedAt": "2026-11-16T12:40:27.472Z"
+    },
+    "appeeky-spec-social": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-social/SKILL.md",
+      "skillFolderHash": "41691c2214ae9e904d065ab6559f48d606bbe8da",
+      "installedAt": "2026-11-16T12:40:27.473Z",
+      "updatedAt": "2026-11-16T12:40:27.473Z"
+    },
+    "appeeky-spec-targets": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-targets/SKILL.md",
+      "skillFolderHash": "c0405c84144b2f56ca300e92491df1dbaefefe64",
+      "installedAt": "2026-11-16T12:40:27.474Z",
+      "updatedAt": "2026-11-16T12:40:27.474Z"
+    },
+    "appeeky-spec-ugc": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-ugc/SKILL.md",
+      "skillFolderHash": "595cf2ab44b80d7ff9da4456b65b0f46906afb3b",
+      "installedAt": "2026-11-16T12:40:27.476Z",
+      "updatedAt": "2026-11-16T12:40:27.476Z"
+    },
+    "appeeky-spec-visibility": {
+      "source": "appeeky/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/skills.git",
+      "commit": "761b98b1e7272de1c490548180fb3cfeacc33167",
+      "skillPath": "skills/appeeky-spec-visibility/SKILL.md",
+      "skillFolderHash": "c6a73b85ac7bfffbc7443a75e2591ed38866e7b6",
+      "installedAt": "2026-11-16T12:40:27.477Z",
+      "updatedAt": "2026-11-16T12:40:27.477Z"
     }
   },
   "dismissed": {

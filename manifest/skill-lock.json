@@ -2489,11 +2489,12 @@
       "source": "caldoai/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/caldoai/skills.git",
+      "commit": "bd73b2ea5eb854ab8f0553fb41f77c8786f28f82",
       "skillPath": "skills/untangle-codebase/SKILL.md",
       "skillFolderHash": "bf2f9fc0f8dcd62103862d30260007dfecd7ea35",
       "pluginName": "untangle-codebase",
       "installedAt": "2026-11-06T01:01:49.829Z",
-      "updatedAt": "2026-11-06T01:01:49.829Z"
+      "updatedAt": "2026-11-17T21:14:47.870Z"
     },
     "no-comments": {
       "source": "cursor/plugins",
@@ -5536,6 +5537,17 @@
       "skillFolderHash": "2bafd62db079eae1a4b6c34d0af4f9c3490266a2",
       "installedAt": "2026-11-16T14:55:10.186Z",
       "updatedAt": "2026-11-16T14:55:10.186Z"
+    },
+    "prune-tests": {
+      "source": "caldoai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/caldoai/skills.git",
+      "commit": "bd73b2ea5eb854ab8f0553fb41f77c8786f28f82",
+      "skillPath": "skills/prune-tests/SKILL.md",
+      "skillFolderHash": "420c13fb17aae2faa525a61cbe8d20575ecde7ce",
+      "pluginName": "prune-tests",
+      "installedAt": "2026-11-17T21:14:47.867Z",
+      "updatedAt": "2026-11-17T21:14:47.867Z"
     }
   },
   "dismissed": {

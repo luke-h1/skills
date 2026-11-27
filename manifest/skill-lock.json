@@ -5678,6 +5678,39 @@
       "pluginName": "prune-tests",
       "installedAt": "2026-11-17T21:14:47.867Z",
       "updatedAt": "2026-11-23T18:54:23.580Z"
+    },
+    "self-documented-code": {
+      "source": "marekkirejczyk/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/marekkirejczyk/skills.git",
+      "commit": "c3b71527d029be4b9cafa953203fdfc043c4066d",
+      "skillPath": "skills/self-documented-code/SKILL.md",
+      "skillFolderHash": "2581de41247e5156e587688162d154809e1f7bc9",
+      "pluginName": "marekkirejczyk-skills",
+      "installedAt": "2026-11-27T11:55:43.111Z",
+      "updatedAt": "2026-11-27T11:55:43.111Z"
+    },
+    "refactor-tests": {
+      "source": "marekkirejczyk/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/marekkirejczyk/skills.git",
+      "commit": "c3b71527d029be4b9cafa953203fdfc043c4066d",
+      "skillPath": "skills/refactor-tests/SKILL.md",
+      "skillFolderHash": "b85f16f2ba1662d061cd4282699255dd01e0557d",
+      "pluginName": "marekkirejczyk-skills",
+      "installedAt": "2026-11-27T11:55:52.183Z",
+      "updatedAt": "2026-11-27T11:55:52.183Z"
+    },
+    "refactor-evals": {
+      "source": "marekkirejczyk/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/marekkirejczyk/skills.git",
+      "commit": "c3b71527d029be4b9cafa953203fdfc043c4066d",
+      "skillPath": "skills/refactor-evals/SKILL.md",
+      "skillFolderHash": "e8f41c5eb9e8219bb4384f715c46beb59149c797",
+      "pluginName": "marekkirejczyk-skills",
+      "installedAt": "2026-11-27T11:55:56.626Z",
+      "updatedAt": "2026-11-27T11:55:56.626Z"
     }
   },
   "dismissed": {

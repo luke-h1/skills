@@ -5711,6 +5711,16 @@
       "pluginName": "marekkirejczyk-skills",
       "installedAt": "2026-11-27T11:55:56.626Z",
       "updatedAt": "2026-11-27T11:55:56.626Z"
+    },
+    "reanimated-skia-performance": {
+      "source": "andreev-danila/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/andreev-danila/skills.git",
+      "commit": "9d12471c607276d2555eb90a3822fca7f14dc550",
+      "skillPath": "skills/reanimated-skia-performance/SKILL.md",
+      "skillFolderHash": "d6a665d19c7f19897d9c9c18523d35fcea1d13de",
+      "installedAt": "2026-11-29T22:37:20.345Z",
+      "updatedAt": "2026-11-29T22:37:20.345Z"
     }
   },
   "dismissed": {

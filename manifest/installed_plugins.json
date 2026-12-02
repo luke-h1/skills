@@ -149,6 +149,16 @@
         "lastUpdated": "2026-11-14T19:48:04.329Z",
         "gitCommitSha": "3dbd22ff12742fb28c9700b9760baa29ed41dc13"
       }
+    ],
+    "i-have-adhd@i-have-adhd": [
+      {
+        "scope": "user",
+        "installPath": "/Users/lukehowsam/.claude/plugins/cache/i-have-adhd/i-have-adhd/0.4.1",
+        "version": "0.4.1",
+        "installedAt": "2026-12-02T15:11:02.253Z",
+        "lastUpdated": "2026-12-02T15:11:02.253Z",
+        "gitCommitSha": "08ef2113990e2578f5f3097763211f0d53dc0f87"
+      }
     ]
   }
 }

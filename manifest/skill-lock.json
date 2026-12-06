@@ -533,6 +533,17 @@
       "sourceUrl": "https://github.com/claude-office-skills/skills.git",
       "updatedAt": "2026-11-15T11:36:33.363Z"
     },
+    "activitykit": {
+      "commit": "8d90fd121a263355a4fb44fd082af1416a5c1c2a",
+      "installedAt": "2026-12-06T02:08:12.446Z",
+      "pluginName": "all-ios-skills",
+      "skillFolderHash": "aa06e4d68e60cedb6644bb1662197e4657451b20",
+      "skillPath": "skills/activitykit/SKILL.md",
+      "source": "dpearson2699/swift-ios-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dpearson2699/swift-ios-skills.git",
+      "updatedAt": "2026-12-06T02:08:12.446Z"
+    },
     "ad-creative-edit": {
       "installedAt": "2026-10-04T13:11:18.787Z",
       "pluginName": "ua-skills",
@@ -2466,6 +2477,16 @@
       "sourceUrl": "https://github.com/software-mansion-labs/skills.git",
       "updatedAt": "2026-05-06T09:53:44.180Z"
     },
+    "expo-react-native-performance": {
+      "commit": "cf93c57cac89d6fc3e4194686000411567f5caf3",
+      "installedAt": "2026-12-06T00:41:44.915Z",
+      "skillFolderHash": "5ddb1c7a72cf50cd33511c71a5ad98b7d7f55785",
+      "skillPath": "skills/.experimental/expo-react-native-performance/SKILL.md",
+      "source": "pproenca/dot-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pproenca/dot-skills.git",
+      "updatedAt": "2026-12-06T00:41:44.915Z"
+    },
     "expo-upgrade": {
       "commit": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
       "installedAt": "2026-10-16T17:32:08.963Z",
@@ -2691,22 +2712,24 @@
       "updatedAt": "2026-10-27T00:16:42.777Z"
     },
     "golang-code-style": {
+      "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
       "installedAt": "2026-10-27T00:16:42.778Z",
       "skillFolderHash": "22fb4807a19faee2955bd45b3eee737cfdeaed41",
       "skillPath": "skills/golang-code-style/SKILL.md",
       "source": "samber/cc-skills-golang",
       "sourceType": "github",
       "sourceUrl": "https://github.com/samber/cc-skills-golang.git",
-      "updatedAt": "2026-10-27T00:16:42.778Z"
+      "updatedAt": "2026-12-06T00:32:26.620Z"
     },
     "golang-concurrency": {
+      "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
       "installedAt": "2026-10-27T00:16:42.778Z",
       "skillFolderHash": "8396cc7b30ae9ec5dfd64b4b00b5bd6eb5460e78",
       "skillPath": "skills/golang-concurrency/SKILL.md",
       "source": "samber/cc-skills-golang",
       "sourceType": "github",
       "sourceUrl": "https://github.com/samber/cc-skills-golang.git",
-      "updatedAt": "2026-10-27T00:16:42.778Z"
+      "updatedAt": "2026-12-06T00:32:34.622Z"
     },
     "golang-context": {
       "installedAt": "2026-10-27T00:16:42.779Z",
@@ -2781,13 +2804,14 @@
       "updatedAt": "2026-10-27T00:16:42.784Z"
     },
     "golang-error-handling": {
+      "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
       "installedAt": "2026-10-27T00:16:42.784Z",
       "skillFolderHash": "aaad19ba1ebd07b7498f30805f40ae56087d81e6",
       "skillPath": "skills/golang-error-handling/SKILL.md",
       "source": "samber/cc-skills-golang",
       "sourceType": "github",
       "sourceUrl": "https://github.com/samber/cc-skills-golang.git",
-      "updatedAt": "2026-10-27T00:16:42.784Z"
+      "updatedAt": "2026-12-06T00:32:32.423Z"
     },
     "golang-google-wire": {
       "installedAt": "2026-10-27T00:16:42.785Z",
@@ -2998,13 +3022,14 @@
       "updatedAt": "2026-10-27T00:16:42.800Z"
     },
     "golang-security": {
+      "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
       "installedAt": "2026-10-27T00:16:42.800Z",
       "skillFolderHash": "07087f49965f376cfccc21c763cb5b1504023c8b",
       "skillPath": "skills/golang-security/SKILL.md",
       "source": "samber/cc-skills-golang",
       "sourceType": "github",
       "sourceUrl": "https://github.com/samber/cc-skills-golang.git",
-      "updatedAt": "2026-10-27T00:16:42.800Z"
+      "updatedAt": "2026-12-06T00:32:36.819Z"
     },
     "golang-spf13-cobra": {
       "installedAt": "2026-10-27T00:16:42.801Z",
@@ -3061,13 +3086,14 @@
       "updatedAt": "2026-10-27T00:16:42.803Z"
     },
     "golang-testing": {
+      "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
       "installedAt": "2026-10-27T00:16:42.804Z",
       "skillFolderHash": "dcae2aa30026d1ffba3397da2d990a0f8566fccc",
       "skillPath": "skills/golang-testing/SKILL.md",
       "source": "samber/cc-skills-golang",
       "sourceType": "github",
       "sourceUrl": "https://github.com/samber/cc-skills-golang.git",
-      "updatedAt": "2026-10-27T00:16:42.804Z"
+      "updatedAt": "2026-12-06T00:32:28.823Z"
     },
     "golang-troubleshooting": {
       "installedAt": "2026-10-27T00:16:42.805Z",
@@ -3528,6 +3554,16 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "updatedAt": "2026-11-15T11:36:12.969Z"
     },
+    "kubernetes-specialist": {
+      "commit": "781572d084b03fdd9f048af030d1dd7c841a6e4b",
+      "installedAt": "2026-12-06T00:32:43.349Z",
+      "skillFolderHash": "7a4aa29fee55effc4b696d0f4c04612fbb9f0a2c",
+      "skillPath": "plugin/skills/kubernetes-specialist/SKILL.md",
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Jeffallan/claude-skills.git",
+      "updatedAt": "2026-12-06T00:32:43.349Z"
+    },
     "landing-page-generator": {
       "installedAt": "2026-11-15T11:36:12.970Z",
       "skillFolderHash": "20868637eb0bf72bee286cbc1360869a1fecce4d",
@@ -3593,6 +3629,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git",
       "updatedAt": "2026-12-04T15:24:01.387Z"
+    },
+    "limrun-maestro-testing": {
+      "commit": "e81b5d2c64c5aad3a8a065f04531d2219e5faa79",
+      "installedAt": "2026-12-06T00:41:37.933Z",
+      "skillFolderHash": "6d86ae7efdc0c6c644c4ab1550df2ac5eee221ea",
+      "skillPath": "skills/limrun-maestro-testing/SKILL.md",
+      "source": "limrun-inc/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/limrun-inc/skills.git",
+      "updatedAt": "2026-12-06T00:41:37.933Z"
     },
     "link-building": {
       "installedAt": "2026-11-15T11:36:12.973Z",
@@ -4023,6 +4069,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "updatedAt": "2026-11-15T11:36:12.989Z"
+    },
+    "open-slideshow": {
+      "commit": "db2d6f48a0d4509fb7e0d3ebb55facc4b4936f3a",
+      "installedAt": "2026-12-06T18:37:57.897Z",
+      "skillFolderHash": "02fc9237569f66006cf6f90645b29aefa0008cae",
+      "skillPath": "skills/open-slideshow/SKILL.md",
+      "source": "appeeky/open-slideshow",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/appeeky/open-slideshow.git",
+      "updatedAt": "2026-12-06T18:37:57.897Z"
     },
     "open-source-strategy": {
       "installedAt": "2026-11-15T11:36:12.990Z",
@@ -4564,6 +4620,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "updatedAt": "2026-11-15T11:36:13.007Z"
+    },
+    "redis-core": {
+      "commit": "74708dab4b3f81a9845803c3f642a4f7d443af69",
+      "installedAt": "2026-12-06T00:32:47.135Z",
+      "skillFolderHash": "daeb3ccb146628c35a53775a43163440c3fa55dd",
+      "skillPath": "skills/redis-core/SKILL.md",
+      "source": "redis/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/redis/agent-skills.git",
+      "updatedAt": "2026-12-06T00:32:47.135Z"
     },
     "refactor-evals": {
       "commit": "c3b71527d029be4b9cafa953203fdfc043c4066d",
@@ -5240,6 +5306,17 @@
       "sourceUrl": "https://github.com/appeeky/ua-skills.git",
       "updatedAt": "2026-10-04T13:11:18.795Z"
     },
+    "supabase-postgres-best-practices": {
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "installedAt": "2026-12-06T00:32:45.291Z",
+      "pluginName": "postgres-best-practices",
+      "skillFolderHash": "27bde25111c4cd5e6f803fc9db5fbffe27bb26cf",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/supabase/agent-skills.git",
+      "updatedAt": "2026-12-06T00:32:45.291Z"
+    },
     "swiftui-expert-skill": {
       "commit": "62bd760f005093d1e2e4de5db156e456a5f96400",
       "installedAt": "2026-02-07T22:39:01.453Z",
@@ -5354,6 +5431,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "updatedAt": "2026-11-15T11:36:13.032Z"
+    },
+    "terraform-style-guide": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "installedAt": "2026-12-06T00:32:38.546Z",
+      "skillFolderHash": "e065e597ff55b717f0d74320448057b0cd6659d4",
+      "skillPath": "plugins/terraform/skills/terraform-style-guide/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/hashicorp/agent-skills.git",
+      "updatedAt": "2026-12-06T00:32:38.546Z"
+    },
+    "terraform-test": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "installedAt": "2026-12-06T00:32:40.130Z",
+      "skillFolderHash": "2549482b2946b6953ccc188820423bdd257314ab",
+      "skillPath": "plugins/terraform/skills/terraform-test/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/hashicorp/agent-skills.git",
+      "updatedAt": "2026-12-06T00:32:40.130Z"
     },
     "test-driven-development": {
       "installedAt": "2026-02-07T22:38:56.076Z",

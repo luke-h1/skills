@@ -1580,6 +1580,16 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "updatedAt": "2026-11-15T11:36:12.906Z"
     },
+    "break-ui": {
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+      "installedAt": "2026-12-09T23:05:42.483Z",
+      "skillFolderHash": "5e1b8d0af1a6785126f1bf073a929618569af645",
+      "skillPath": "skills/break-ui/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "updatedAt": "2026-12-09T23:05:42.483Z"
+    },
     "build-iterated-agentic-loop": {
       "installedAt": "2026-09-03T19:10:42.182Z",
       "skillFolderHash": "fa04a5cc4842e561e7182b3a074b91c18ffbc1df",
@@ -2559,6 +2569,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
       "updatedAt": "2026-09-29T10:48:47.330Z"
+    },
+    "fix-layout-shift": {
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+      "installedAt": "2026-12-09T23:05:42.490Z",
+      "skillFolderHash": "c527a7dc0f9e23d3682f175a5fa969abf2fd762f",
+      "skillPath": "skills/fix-layout-shift/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "updatedAt": "2026-12-09T23:05:42.490Z"
     },
     "footer-generator": {
       "installedAt": "2026-11-15T11:36:12.940Z",
@@ -3941,6 +3961,16 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills.git",
       "updatedAt": "2026-11-15T11:36:12.985Z"
     },
+    "mobile-native": {
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+      "installedAt": "2026-12-09T23:05:42.493Z",
+      "skillFolderHash": "00b2ef3a99d4048af1a14c844c8d170297e94469",
+      "skillPath": "skills/mobile-native/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "updatedAt": "2026-12-09T23:05:42.493Z"
+    },
     "modern-web-guidance": {
       "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
       "installedAt": "2026-11-16T14:55:10.186Z",
@@ -4884,6 +4914,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-04T17:27:55.328Z"
+    },
+    "review-animations": {
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+      "installedAt": "2026-12-09T23:05:42.496Z",
+      "skillFolderHash": "5b83aaadbcae77e09b07b5057c342b8074f7225b",
+      "skillPath": "skills/review-animations/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "updatedAt": "2026-12-09T23:05:42.496Z"
     },
     "review-management": {
       "commit": "f46308d300e24ad3988f7880d987d22e6bcda136",

@@ -159,6 +159,16 @@
         "lastUpdated": "2026-12-02T15:11:02.253Z",
         "gitCommitSha": "08ef2113990e2578f5f3097763211f0d53dc0f87"
       }
+    ],
+    "rust-analyzer-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/lukehowsam/.claude/plugins/cache/claude-plugins-official/rust-analyzer-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-12-11T14:18:48.448Z",
+        "lastUpdated": "2026-12-11T14:18:48.448Z",
+        "gitCommitSha": "60e6c443233d0000000009ebf0b1bdd3f11e0725"
+      }
     ]
   }
 }

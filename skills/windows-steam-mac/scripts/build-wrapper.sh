@@ -3,7 +3,7 @@
 # with a visible UI (D3DMetal) and a working microphone.
 set -eu
 
-TEMPLATE="${TEMPLATE:-Template-1.0.27}"
+TEMPLATE="${TEMPLATE:-Template-1.0.31}"
 # Sikarugir engines 10.0_7 and later fail mic capture with -10879 (Sikarugir issue #275).
 ENGINE="${ENGINE:-WS12WineSikarugir10.0_6}"
 NAME="${NAME:-Steam}"

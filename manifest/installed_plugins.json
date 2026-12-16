@@ -19,7 +19,11 @@
         "version": "1.0.0",
         "installedAt": "2026-01-17T13:32:25.866Z",
         "lastUpdated": "2026-01-17T13:32:25.866Z",
-        "gitCommitSha": "960156c49c0973a4d796592f58dc4151907f204f"
+        "gitCommitSha": "960156c49c0973a4d796592f58dc4151907f204f",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/expo-app-design"
+        }
       }
     ],
     "expo-deployment@expo-plugins": [
@@ -29,7 +33,11 @@
         "version": "1.0.0",
         "installedAt": "2026-01-17T13:32:33.515Z",
         "lastUpdated": "2026-01-17T13:32:33.515Z",
-        "gitCommitSha": "960156c49c0973a4d796592f58dc4151907f204f"
+        "gitCommitSha": "960156c49c0973a4d796592f58dc4151907f204f",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/expo-deployment"
+        }
       }
     ],
     "upgrading-expo@expo-plugins": [
@@ -39,7 +47,11 @@
         "version": "1.0.0",
         "installedAt": "2026-01-17T13:32:41.087Z",
         "lastUpdated": "2026-01-17T13:32:41.087Z",
-        "gitCommitSha": "960156c49c0973a4d796592f58dc4151907f204f"
+        "gitCommitSha": "960156c49c0973a4d796592f58dc4151907f204f",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/upgrading-expo"
+        }
       }
     ],
     "react-native-best-practices@callstack-agent-skills": [
@@ -49,7 +61,14 @@
         "version": "2508715a2f01",
         "installedAt": "2026-01-17T13:33:16.434Z",
         "lastUpdated": "2026-01-17T13:33:16.434Z",
-        "gitCommitSha": "2508715a2f01abb06e210b844c117b182e12a6ba"
+        "gitCommitSha": "2508715a2f01abb06e210b844c117b182e12a6ba",
+        "entryDeclarations": {
+          "skills": [
+            "./skills/react-native-best-practices"
+          ],
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "sentry@claude-plugins-official": [
@@ -69,7 +88,11 @@
         "version": "9.1.1",
         "installedAt": "2026-02-08T23:16:18.204Z",
         "lastUpdated": "2026-02-08T23:16:18.204Z",
-        "gitCommitSha": "b2ddf59db46cf380964379e9ba2d7279c67fc12b"
+        "gitCommitSha": "b2ddf59db46cf380964379e9ba2d7279c67fc12b",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugin"
+        }
       }
     ],
     "swift-lsp@claude-plugins-official": [
@@ -127,7 +150,11 @@
         "version": "0.4.0",
         "installedAt": "2026-10-07T14:12:20.536Z",
         "lastUpdated": "2026-10-07T14:12:20.536Z",
-        "gitCommitSha": "43145d3a2030d610c1ef9c3bfd1e43dc6019220e"
+        "gitCommitSha": "43145d3a2030d610c1ef9c3bfd1e43dc6019220e",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/accessibility"
+        }
       }
     ],
     "vastai@vastai-skills": [
@@ -137,7 +164,11 @@
         "version": "1.0.0",
         "installedAt": "2026-11-06T13:32:55.249Z",
         "lastUpdated": "2026-11-06T13:32:55.249Z",
-        "gitCommitSha": "32e158c59679f72c73fbd179a943de64ae13c90c"
+        "gitCommitSha": "32e158c59679f72c73fbd179a943de64ae13c90c",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "pstack@cursor-plugins": [
@@ -147,7 +178,11 @@
         "version": "0.15.36",
         "installedAt": "2026-11-14T19:48:04.329Z",
         "lastUpdated": "2026-11-14T19:48:04.329Z",
-        "gitCommitSha": "3dbd22ff12742fb28c9700b9760baa29ed41dc13"
+        "gitCommitSha": "3dbd22ff12742fb28c9700b9760baa29ed41dc13",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./harness/pstack/claude-code"
+        }
       }
     ],
     "i-have-adhd@i-have-adhd": [
@@ -157,7 +192,11 @@
         "version": "0.4.1",
         "installedAt": "2026-12-02T15:11:02.253Z",
         "lastUpdated": "2026-12-02T15:11:02.253Z",
-        "gitCommitSha": "08ef2113990e2578f5f3097763211f0d53dc0f87"
+        "gitCommitSha": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "rust-analyzer-lsp@claude-plugins-official": [

@@ -1409,6 +1409,17 @@
       "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git",
       "updatedAt": "2026-12-04T15:24:01.364Z"
     },
+    "autoresearch": {
+      "commit": "3b18f5e030bb55a46ba4bab3b397e2bf49465cb0",
+      "installedAt": "2026-12-23T15:27:47.004Z",
+      "ref": "master",
+      "skillFolderHash": "60b233d51d78482b23e4d42bf71bbd59dfb7b131",
+      "skillPath": ".agents/skills/autoresearch/SKILL.md",
+      "source": "uditgoenka/autoresearch",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/uditgoenka/autoresearch.git",
+      "updatedAt": "2026-12-23T15:27:47.004Z"
+    },
     "backlink-analysis": {
       "installedAt": "2026-11-15T11:36:12.902Z",
       "skillFolderHash": "b7d7992bd9f05a01daff5c28e71058cb5ff29eac",
@@ -3980,6 +3991,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
       "updatedAt": "2026-11-23T18:54:26.132Z"
+    },
+    "mutation-testing": {
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "installedAt": "2026-12-23T15:28:02.061Z",
+      "ref": "main",
+      "skillFolderHash": "586088a0dcc07f124d6e76647332c91e25e82e84",
+      "skillPath": "plugins/mutation-testing/skills/mutation-testing/SKILL.md",
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/trailofbits/skills.git",
+      "updatedAt": "2026-12-23T15:28:02.061Z"
     },
     "n8n-workflow": {
       "installedAt": "2026-11-15T11:36:33.458Z",

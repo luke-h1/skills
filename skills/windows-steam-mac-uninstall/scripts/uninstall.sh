@@ -54,11 +54,23 @@ osascript -e "tell application id \"$BUNDLE_ID\" to quit" >/dev/null 2>&1 || tru
 # The engine wineserver aborts outside the launcher environment, so stop the processes by path.
 pkill -f "$APP/Contents/" 2>/dev/null || true
 sleep 2
+# Wine shows a Windows path as the command of its processes, so pkill -f does not find them.
+# lsof finds them by the engine binary that they map.
+engine_pids() {
+	lsof -t -- "$APP/Contents/SharedSupport/wine/bin/wine" "$APP/Contents/SharedSupport/wine/bin/wineserver" 2>/dev/null | sort -u
+}
+for signal in TERM KILL; do
+	pids=$(engine_pids)
+	[ -n "$pids" ] || break
+	echo "$pids" | xargs kill -s "$signal" 2>/dev/null || true
+	sleep 2
+done
 
 printf '%s\n' "$targets" | sed '/^$/d' | while IFS= read -r p; do
 	rm -rf "$p"
 	echo "removed $p"
 done
+[ "$(ls -A "$APPS" 2>/dev/null)" = .DS_Store ] && rm -f "$APPS/.DS_Store"
 rmdir "$APPS" 2>/dev/null || true
 
 tccutil reset Microphone "$BUNDLE_ID" >/dev/null 2>&1 || true

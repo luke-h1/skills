@@ -11,14 +11,17 @@
     "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
     "zed",
+    "zencoder",
     "claude-code"
   ],
+  "lastSelectedScope": "global",
   "skills": {
     "404-page-generator": {
       "installedAt": "2026-11-15T11:36:12.892Z",
@@ -5378,6 +5381,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/supabase/agent-skills.git",
       "updatedAt": "2026-12-06T00:32:45.291Z"
+    },
+    "swarm-review": {
+      "commit": "15eb7be9c60a955424d3ab7642eecc2e9bf88d3f",
+      "installedAt": "2026-12-29T23:29:34.464Z",
+      "skillFolderHash": "73cf9e0d2a85c526e2884fe27484bfb1afb4b83f",
+      "skillPath": "skills/swarm-review/SKILL.md",
+      "source": "okwasniewski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/okwasniewski/skills.git",
+      "updatedAt": "2026-12-29T23:29:34.464Z"
     },
     "swiftui-expert-skill": {
       "commit": "62bd760f005093d1e2e4de5db156e456a5f96400",
